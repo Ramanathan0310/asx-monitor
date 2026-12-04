@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-04",
+  "threshold": 5.0,
+  "total": 31,
+  "flagged": [
+    {
+      "ticker": "CAT.AX",
+      "name": "Catapult Group",
+      "list": "Portfolio",
+      "data": {
+        "price": 2.5,
+        "low": 2.5,
+        "high": 4.75
+      },
+      "dist": 0.0,
+      "pos": 0.0
+    },
+    {
+      "ticker": "LBL.AX",
+      "name": "LaserBond",
+      "list": "Portfolio",
+      "data": {
+        "price": 0.495,
+        "low": 0.485,
+        "high": 0.655
+      },
+      "dist": 2.06,
+      "pos": 5.9
+    },
+    {
+      "ticker": "APE.AX",
+      "name": "Eagers Automotive",
+      "list": "Portfolio",
+      "data": {
+        "price": 14.21,
+        "low": 13.45,
+        "high": 29.26
+      },
+      "dist": 5.65,
+      "pos": 4.8
+    },
+    {
+      "ticker": "ARB.AX",
+      "name": "ARB Corporation",
+      "list": "Portfolio",
+      "data": {
+        "price": 17.72,
+        "low": 16.21,
+        "high": 33.14
+      },
+      "dist": 9.32,
+      "pos": 8.9
+    },
+    {
+      "ticker": "WES.AX",
+      "name": "Wesfarmers",
+      "list": "Portfolio",
+      "data": {
+        "price": 79.23,
+        "low": 70.8,
+        "high": 93.25
+      },
+      "dist": 11.91,
+      "pos": 37.6
+    },
+    {
+      "ticker": "SIG.AX",
+      "name": "Sigma Healthcare",
+      "list": "Portfolio",
+      "data": {
+        "price": 2.84,
+        "low": 2.47,
+        "high": 3.2
+      },
+      "dist": 14.98,
+      "pos": 50.7
+    }
+  ]
+}
