@@ -1,0 +1,838 @@
+{
+  "date": "2026-12-04",
+  "total": 31,
+  "results": [
+    {
+      "ticker": "MQG",
+      "name": "Macquarie Group",
+      "list": "Portfolio",
+      "count": 0,
+      "items": []
+    },
+    {
+      "ticker": "LBL",
+      "name": "LaserBond",
+      "list": "Portfolio",
+      "count": 0,
+      "items": []
+    },
+    {
+      "ticker": "WES",
+      "name": "Wesfarmers",
+      "list": "Portfolio",
+      "count": 5,
+      "items": [
+        {
+          "title": "Wesfarmers (ASX:WES): Retail Pressures and Business Outlook in the ASX 20 - Kalkine Media",
+          "source": "Kalkine Media",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbUMzSWJHUDllN015YTE4WFR4OTFMUklOYnpBSWJYaW05MzY0ZWFMQWNGTzBtcWhQLWNBZlgwNmttbFhZNmVfOVVhQy1zdHAxMVQ4cVkwbHphU19Ud2wxcWdIYWFJSzMxT2Frc1dYV0xpRGZBcWhwbU13MnZWdzh3dFVMSXlWaWJZS1J6TGRmM01IcDFQc3ZKUDdkYlNZYmNUT1VENDJfYXpEdEZKQTBjS0Z1TkZxMzU1?oc=5",
+          "published": "04 Dec 00:11",
+          "channel": "Google News"
+        },
+        {
+          "title": "Wesfarmers (ASX:WES): How Is Its Retail Strategy Evolving as Demand Moderates? - Kalkine",
+          "source": "Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQU1ZCN0stMXQ5V09kYnBJZUxqMWhXUmx6aE1CWXA3eUdzOFUwdllPQ3lIWUZaUDNSYWNBNWcyVWhKSEdxbFRGWlVlSnhLV1pybFc1cW9YM2I2VU4yYzgtbC16NU9aSmMyZjgxdW5GZ0hKNmw0d29GaTRaWGJUaVJfT3VoNTRBX1VLblM2RGtwZHhiYWtFYVl0OHhkNEV6YXdlOTJ4dk11TkRQTkJ3?oc=5",
+          "published": "04 Dec 10:46",
+          "channel": "Google News"
+        },
+        {
+          "title": "Wesfarmers shares: I looked at the bull and the bear case, and here is where I stand - The Motley Fool Australia",
+          "source": "The Motley Fool Australia",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcjJ5Zml6cUF1ekk3RVhUSWgxUjYxVjZiakpxVVN1eWs3SmduZFRkSHdKczBIZ2lCRERkWlluX2wwUzNRNUt1bWlXY0kzRnk0NXl2elQ2R0FESlpkTW1uVVhyQTRLX0pjWGNseWtLMUxLbS11bUd4TVFwa1dwdUp2ZTlhT2ZBNEVhMmNHRnFGUnZhOTZNLW93d2Zpa2Rsd3l5R2Vrb1ZaNExZaXJrNXduTVFaSmRyUXhjQVE?oc=5",
+          "published": "03 Dec 22:18",
+          "channel": "Google News"
+        },
+        {
+          "title": "Wesfarmers (ASX:WES): ASX 20 Conglomerate Widens Its Growth Bets Beyond Retail - Kalkine Media",
+          "source": "Kalkine Media",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQd19VSk9oZ2REWGNlVm1UTlZ2LXlGeExZWHVoOFJMTjlGRVlUVzIwZFhieU5TTm5obTl0QTNWam4waWdtRFdaZHZxaExsS0JPQWIwbTRiaFlvcmRSa3ZqUHlXX3ZwRl8wZmJkZWI1QnNKNXppSkdWUjRzX3c2VDhUMG1rUVUwYXpVVndSZVZNNE9QTUdtX3N4VXBuT2c3YlBRMHBvSUpoR0N2RURPYlBBTHFxdFNiZ3NzUFE?oc=5",
+          "published": "04 Dec 04:05",
+          "channel": "Google News"
+        },
+        {
+          "title": "Wesfarmers (ASX:WES): How Did the Shares Move as Consumer Stocks Fell After Weak GDP Data? - Kalkine",
+          "source": "Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVXVrU00yTFFlTzFCbHZ2d3dOdjRxQkQ3M21HRW4xcVdMQmtPNlBvYXpqUjNrYmJHZkFjLWpmS0lEcDE5M0Z6VmJHTFkwc2hneW9tRmI0YzRDOTlJaDhmQUVJaWxBV3JIS0Q4c0J1elhYOXN6ZHlGNFJMWV9nS1EzcHBpNTEybG5qbzZaaFc0YWd6OHduallNYzhjYURxQXhVN1JJejZCUXB5TUF3RnFWNVUxLTNyaGNkeUJfaWkwNA?oc=5",
+          "published": "03 Dec 09:48",
+          "channel": "Google News"
+        }
+      ]
+    },
+    {
+      "ticker": "APE",
+      "name": "Eagers Automotive",
+      "list": "Portfolio",
+      "count": 3,
+      "items": [
+        {
+          "title": "Eagers Automotive (ASX:APE): What Does Its Expansion Mean for 2026 Revenue? - Kalkine",
+          "source": "Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSGM3eEhaOVk2ZUhqMGIzdFAtYnJSMEEzdkNVMktkdnV6ODRKMkxJbHBMNFFiYlZKVHMzQmdKZHNvaHl2RXpodzNHQUJnZGU0d1pJTEV0WXMwNFhsTEwwUXdsNFVIcWV6WGNrbEFXRGxFajdmd1AwT001ZWxrLTVUTXBlUVZsSlBseHE2SzYzN2d2T3p4T3Etb2xIczZfTVFuUGwtRjFWYkg?oc=5",
+          "published": "04 Dec 10:46",
+          "channel": "Google News"
+        },
+        {
+          "title": "Eagers Automotive (ASX:APE): ASX 200 Car Retailer Regains Momentum After a Quieter November - Kalkine Media",
+          "source": "Kalkine Media",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNN3g4MFNFS21iWnBmMjFQcG9WU0VRb3RnUFpNMHUyd0VSLUJrVmhEXzVTM2V2cGRlQlFIbFU1NklPVkNFbk56NUVuU0VPcF9XQjNRbXhyd2lVWkxwZWlieFBWUW9PUzJPWVB1SUk0bTVpeVJCWjNnWkpHRTdtVHJKM3M4ZFlOVzFncmk3TzFEb25uUk9GM3RjTkZrYXFDUzRFdjlORS0zR0w3c0RWLXk3VWFMUUw5N2t5SEJFYTRBRENIVEkyZjhxRWI1cw?oc=5",
+          "published": "04 Dec 06:36",
+          "channel": "Google News"
+        },
+        {
+          "title": "What Does Eagers Automotive's (ASX:APE) Record Half-Year Result Mean for Its Dealership Group? - Kalkine",
+          "source": "Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaWFzLVdLUHpwQVZFNVl0R3NaVi1JQkxSVWV3WVZFcWtmR1lVaHZPNW1kUVV0Wk5VSU96eENZY2VjOTdaWGh5dUdiTVhfOXNFRHZLeHprendWSXZmU3prajU5cEU5Y2ZGa2Q0OThXY1pfdWxaUnU4MWlMS3R5bTM2OUhkbm5UdkpNb1NGb254ajlsZjFubGxaOENJdnJJMEZtQXlBaEg2ajdvZjZ2bUpiaDgtVTlFdDVXT3VpR09LSGpmNVJh?oc=5",
+          "published": "03 Dec 07:57",
+          "channel": "Google News"
+        }
+      ]
+    },
+    {
+      "ticker": "SGH",
+      "name": "SGH Limited",
+      "list": "Portfolio",
+      "count": 1,
+      "items": [
+        {
+          "title": "CITIWARRANTS 55.7937 SGH MINI SHORT (ASX:SGHKOR) - www.intelligentinvestor.com.au",
+          "source": "www.intelligentinvestor.com.au",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOejRnWm1nc25tejRFV0d1U0g2VnQ1M1M1RlljcENucEQwbGN5eXMzbkdrOWZpOWd5LVRSVFFxZi1TSzhKTjhDMkpYWV9hZlgxQ05pXzdBMkpFSmFYN2ktYjdPUkJmQ2RIOWRETEpaa0ZwbmVDeW9oWjdFNmRvSTNZbmJDbDJHZFg2VFgweExyRUZ6aEpXdXc?oc=5",
+          "published": "03 Dec 07:11",
+          "channel": "Google News"
+        }
+      ]
+    },
+    {
+      "ticker": "EOL",
+      "name": "Energy One",
+      "list": "Portfolio",
+      "count": 4,
+      "items": [
+        {
+          "title": "Energy One (ASX:EOL) Shares Ease With Recurring Revenue Growth in View - Kalkine",
+          "source": "Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV3NRaU4xenA5YmUtSlp0N0xMZzlrRnpfemZxVG9tZENkU1c3NW03S1J5QjhMbHFqc3Rkc2czMXdFR2dRd3M5X3JCbkRBbU5PcE0xN3c1WFhmOEd0cC1RNWticHF2V3hXVV8zQWxaN0gxSmhSV3dtdHBWRnNzV0FWRTd4akxVUHFFVTdCaTJmbmo0eUc4bkx5YjRHNEgxUWZlNGlHem9wR1JlQQ?oc=5",
+          "published": "04 Dec 04:37",
+          "channel": "Google News"
+        },
+        {
+          "title": "Energy One (ASX:EOL): How Does the GMSL Acquisition Change Its European Business? - Kalkine",
+          "source": "Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNjEtaHc5d282TmNHY2dMdkdUbEh3Y2czMndwckNfbnc4NVZGeFNVRGpYblN5TThRNzJPS01pY2FVd0JjZERFTlkzZU13Y1hrdjU3cExHZ0RleFR6d3FrU3BSV09WQ2txbHZuR2c0Z0Y1cU1FUXpsdVZENng1SkVfYy1kQWdDX0FhWW1RN2JaRmhKRUVOYXlBWTU4ajFKaDNybVhrWUZRQ2RYRzVQV3FRMw?oc=5",
+          "published": "03 Dec 09:03",
+          "channel": "Google News"
+        },
+        {
+          "title": "ChartWatch ASX Scans: Avita Medical, Bank of Queensland, Global X Cybersecurity ETF, Energy One, Universal Store - Market Index",
+          "source": "Market Index",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdU1VRlA4LU9BTGp2TGt2cV9aNTdsMlMwTFJZRU56d0J1TTI1M3dMbGlTYmZIbHpnOUQ3STlsTlU4Q01ibm9SdTh6UTljTjdyamVXdTRyQU9TZnpUREV1U1k0alBQOGRCdzI3VEN3a2YwNWZBRmtnRVZFc0VxOWVMbE9iSVdIWTNrN1BESndPUHB1X3VhVjBRSTAxUWI3cmlVTDZJSWdrV0QwZkxvVV9UZ1hnbjk5TXFMYkFnTGdVQzczNExObHJYb3BKcFVQZjdGYUpyVlRrWFBwR2s?oc=5",
+          "published": "03 Dec 22:09",
+          "channel": "Google News"
+        },
+        {
+          "title": "What Does Net Cash and 91% Recurring Revenue Mean for Energy One Limited (ASX:EOL)? - Kalkine",
+          "source": "Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYThzR1RCaEhlcUItQ3BFZUFOSWxrZl9sdVlSZmVTbC1FU25sVkRKWmVQQ0tiU3VMSXNza0xSaDRkelJ6cGYtMXN2WVlPVGtla3R2cTFQYWQ3aFZLckgway0wR1haaFJHYUc3aGdIRE9udW5sNzdaOUJQUkxQUERFTXVOcHNiMnd2LWdZVE56WGJqSmxySG1MaHlMWDBhaGtubVlSel9jaExFazRFZVhFSjBpNA?oc=5",
+          "published": "02 Dec 11:55",
+          "channel": "Google News"
+        }
+      ]
+    },
+    {
+      "ticker": "ALL",
+      "name": "Aristocrat Leisure",
+      "list": "Portfolio",
+      "count": 2,
+      "items": [
+        {
+          "title": "What Does Aristocrat Leisure's (ASX:ALL) FY26 Result and CEO Transition Mean for Its Gaming Business? - Kalkine",
+          "source": "Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWGRJeWU1RFotcjhlLTFwaE1oQkpOb0Nham92dDNUS2xFTV92X2dicHdwM3RtdHhhNmF6Z2xSMmp1XzU4NEhwSXA2bWVlenJJeFp0UkxhX1p0bl9EZXhqNTVSU0w4a0xYVlkwcE42dEhqNzNpRUE5LUhMLXhqdkttTkhpb3duLWlHSWVEbTVQTGVGSjF5bHBJazd1TnhHaHlsX2J4WDF2U2lMdVBRVHhIR2NONWI0N0VKT0VBNEtzdW9Ed0Y3Ujg2Q1RfcnRIMkRPcEk2ZjJiU00?oc=5",
+          "published": "03 Dec 09:06",
+          "channel": "Google News"
+        },
+        {
+          "title": "Aristocrat Leisure (ASX:ALL): ASX 20 Gaming Leader Opens a Fresh ESG Review - Kalkine Media",
+          "source": "Kalkine Media",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZndHYzZhbHV4U0ZyU2NjdmNFa3RmZmZycmdTU3RmR3dfcjBteVlLOGU1NlFhYXFTa3E5LTB5TWplTDBZQ21fb1hYQWFyT3g3NVpWejN2R0x6SVFsaG4zT0xzUFZRcXdhcmxIby1RbExJV1pWa21OWk80cnE2alJwVXVGWkdkdnhhRW1uVFBQQW81dnYwR3JuTzdRSVRDb0x6cUxyazlQcHVZUm1pNTlLNVVlckZsZw?oc=5",
+          "published": "04 Dec 04:11",
+          "channel": "Google News"
+        }
+      ]
+    },
+    {
+      "ticker": "SNL",
+      "name": "Supply Network",
+      "list": "Portfolio",
+      "count": 2,
+      "items": [
+        {
+          "title": "Supply Network (ASX:SNL) Maps Out Branch Expansion and Systems Investment - Kalkine",
+          "source": "Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSk9EbkkzZlZHektib2dVaUdLYXRsV191Wmx1cUs3dGRDZVFQZlFsWnpUbHl4RVpKLTZBYzBnOHJNSWtYdjQ2NUpUcVZmaXh5V2hBOVk0NVdmU1RpNGplYjNOSTdwSFZPVHp0UlBXMlJBNzFQbndJS2FaQXNud2pqeWlCZWtRT19uUXNkdDhyWU5BMllnSy1tTDNwX1pYLVVwdWZodUotaUlkTGJIdXkw?oc=5",
+          "published": "04 Dec 10:46",
+          "channel": "Google News"
+        },
+        {
+          "title": "Supply Network (ASX:SNL) Shares Could Be Cheap Based On Future Cash Flow - Yahoo Finance",
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZ2NEUlk1aGpFR1ZSUlZ4WDZYdTZXWl84UlBMN25RbGJsVWxVcW5UQktST3I5a082dG1UQk1JdU5zTVVLTE0xekJ2Nkw0c05tbVptbG9FRTgwQURwaVRvamZaWmo0VXoyRUYtRFFUTGMxSmNKS2RfU0NhcDFxMXFxYnEzNTh1eVpudWhVS2ZqSWNwRVlnUUhCMGFB?oc=5",
+          "published": "04 Dec 05:22",
+          "channel": "Google News"
+        }
+      ]
+    },
+    {
+      "ticker": "CSL",
+      "name": "CSL Limited",
+      "list": "Portfolio",
+      "count": 5,
+      "items": [
+        {
+          "title": "Why did CSL shares fall? What the big brokers and history say about buying now - Market Index",
+          "source": "Market Index",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVWVkUUROeGZYR3d4clR1OW1UVzFSOWhHVGNDRWh4eW9DczcwcWFwYzFSdTI2U01Ndl9vSzlpSkJQVmIyV19qTTUycmc1eFZGVHhIbWtmX1lnMjRmdVpoLXpMejRxaWtFMXg5WlZQUkhDNjZfdmZZdFhERzJPamdjS0RXaS1fdTVObXVNb3ZYRGdBa0JYcVdmV1U0cnBqa0hwemNKTnJpYW12NnhMSjFHcklENA?oc=5",
+          "published": "04 Dec 02:14",
+          "channel": "Google News"
+        },
+        {
+          "title": "Why CSL Limited (ASX:CSL) is in focus as the biotech giant's buy-back runs ahead of a new CEO - Kalkine",
+          "source": "Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNS13R1NPVFhYT1VoMklqYTlmMjlaMXpWX0dDbF9iRTIwT0ZCX2huaDJKcUZNaUJEb1B6RmZtRXR1OEptdDFvZWR1WXZJOEJKVnNXcnQzM045M1NSemFzcjBVZFZoQTNtMHdEWDdVblVUZ1AxWmhoaXEyZTNPNnJNV0h0NHl0V1BJcE9pYVhZOEkyZ19DY3pLdTZXY0Joa3hyczNYNXg3NTlKS3ZlOUs4MWd4TXF6MEJXWkFXTkRpSjdrdHNKMEVz?oc=5",
+          "published": "04 Dec 07:07",
+          "channel": "Google News"
+        },
+        {
+          "title": "Scott Power: ASX healthcare stocks lose ground as CSL tumbles - Stockhead",
+          "source": "Stockhead",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNlJBLVY4MWhQaHBPTnhtYlVDOU8wR0h2NkdPSlRHQUxPV1FGd2JzU3VGQkhaNjZNZnJOdE9fX0V3TERpSlhXVHUzLUhKLUFMMzIwSVc3S1NZV3ExajhQVHdHWEYydTVNdjhJNno1bHFpWFE2MFdoZW8yV0p0bUNXNmVPeXZ2NndvUEkyWFRWd2lRWEhlVGtxeg?oc=5",
+          "published": "04 Dec 05:08",
+          "channel": "Google News"
+        },
+        {
+          "title": "Why is the CSL share price sinking 7% today? - The Motley Fool Australia",
+          "source": "The Motley Fool Australia",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMzJqVUV1ZUlZWEEtRWdzS3ZfVkFBZC1oMDl6elZYYjVzQW5vWGNnVmlmbzJvZ3o0b0w5a2x2dGQ5aVMxczZwcS11LTFTYW04WVFWTTExNVZCTUM2WjRtMmdiaDRJMDVJQmNyNG1ZUGN0Mmc2UDVycnBNOWt0OWZVZVNYb0E?oc=5",
+          "published": "03 Dec 02:30",
+          "channel": "Google News"
+        },
+        {
+          "title": "CSL (ASX:CSL) Drops 8% as argenx (NASDAQ:ARGX) Challenges Immunoglobulin in a Phase 3 Trial - Kalkine",
+          "source": "Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRDJ4ZjFjYmF6cUFra3ZQdE13MWM0OXU1aU9telhkWTFQOFUySmMzUGRURGV2aWdTR1JvR1dyS2Nmb2dyV2FNSzhGQ25RTmY0Z0s5Q0tGdXJaeThwNlJkTmIyNkxjajIzc2xpNjlvWU05Q0JBRlhuTGZYMWJKSklWdV9qeVJCRGZEV0JLRGVobEMweElDNTM5Rm50Q2FjdTJwOXJGRFRSbHVrRllPZVJHQUphb2lUUjg3ZG5TU3c2UjM?oc=5",
+          "published": "04 Dec 08:39",
+          "channel": "Google News"
+        }
+      ]
+    },
+    {
+      "ticker": "C79",
+      "name": "Chrysos Corporation",
+      "list": "Portfolio",
+      "count": 1,
+      "items": [
+        {
+          "title": "What Does Chrysos Corporation's (ASX:C79) FY26 Result Mean for PhotonAssay Growth? - Kalkine",
+          "source": "Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcklqcHhYc09TeTdrcVNUaFpCOGxSbmFZbmNRcThtSjUwYlpkbWU3Q3VrSU8yazNVLWRzWlZvdHJTbnJZUHFLYWRnbUl5MEhKSXoxcE9TbGNkT04yTzl4czl3cWVyeHhORmJxR3dOVHlmaTVNR1JKOUpTMGRWamNIZU8tSlp1QlNmVnFDZDdTRkxJRmVnTVUwTzN0bWVYYWJGRk5sQXlWZEdtemlObFRZalQ2YzI1WTcxVzhN?oc=5",
+          "published": "04 Dec 08:52",
+          "channel": "Google News"
+        }
+      ]
+    },
+    {
+      "ticker": "CAT",
+      "name": "Catapult Group",
+      "list": "Portfolio",
+      "count": 1,
+      "items": [
+        {
+          "title": "What Does 28% ACV Growth Mean for Catapult Sports Ltd (ASX:CAT) After Its FY26 Results? - Kalkine",
+          "source": "Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUTVCNzhzdkg5b0lPSVRZbldXc0JHTml2TjVneEZBSU5hVkNaXzd3QUlRYnhaOTdkX0c2bWFabFRUT29WMXRoSUo1MWt0SjUwdzd0eFM3M0RkVGMtYUxUUXFFbVZNYVdRcTFDb01Gak9xWWFTMmViU24zeWJkX0xoVGt4eE9WekFRb1ozNXZvOG1CT3J6dlJROHdaU3RIanVnZDZrNllvRTMyS3pGTkhBcjYyUTBlcHlfTTQ4NDBVYVlYUQ?oc=5",
+          "published": "02 Dec 11:14",
+          "channel": "Google News"
+        }
+      ]
+    },
+    {
+      "ticker": "PME",
+      "name": "Pro Medicus",
+      "list": "Portfolio",
+      "count": 3,
+      "items": [
+        {
+          "title": "Pro Medicus (ASX:PME) Rises With US Imaging Expansion in View - Kalkine",
+          "source": "Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYS1HUmdCem0yVUEtUExvVzZuZTRDVURHMkZQOEZLdFlCaXZ2bzhVcWx1V3lLcWJnNEFVZjY5eUdMaWR0ZXZOai1obzdJZzFHWng5dnVuZVpYd195enBDX3NEVmNQRHE2dTEyTmNtWDR3TDhPNUQ5ZnFhMXl1Nzd6SFI0dTJwdnFJVVFZRUw1Wk5nejRTc3V6SldzeEp3OU4zYjdxSGlNWTludElLWDFR?oc=5",
+          "published": "03 Dec 04:12",
+          "channel": "Google News"
+        },
+        {
+          "title": "CITIWARRANTS 58.6516 PME 06-FEB-35 INSTAL MINI (ASX:PMEJOC) - www.intelligentinvestor.com.au",
+          "source": "www.intelligentinvestor.com.au",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQUhQbHB3VEZ6eGdGYldvMmRySTVxTFVzeTFaRTRzYjl6Y2hCaGdOejNrNVpnOUFvdHlxRnNxZVJuWm5WOWZ5bjFSOVVPOXVVeHVRZy0tU1hTN0U2WEFRSWtubDBfUXI2Y3RjcTJfMXdESEZMRGxUN3pLWW53Z3djX1lyLV94TkFGSHpwNGt6dHREZkZaNHNhbkoxNEwyS0dSNVRTZA?oc=5",
+          "published": "03 Dec 04:05",
+          "channel": "Google News"
+        },
+        {
+          "title": "CITIWARRANTS 93.7893 PME 28-FEB-36 INSTAL MINI (ASX:PMEJOB) - intelligentinvestor.com.au",
+          "source": "intelligentinvestor.com.au",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNV9QTEE2a2YwN3BlSHk5ZEhfMkNIN0k1eDNPWVU4NnJKdm5jNlZWY29lQVdiX0pKaEJrY3V2am1WOUVjUUhCYUZEdFd3bXVpM3dqZWM0RE5yMXRtdDBSQXRiVVU3aENOVV9xcFZpbW5MQVN0bUFKcl96RDQ0ckdqeDJ6Z0pZdEt2WGVKaXpTRDVST1JLTG1jdVR4M2o3a1o1OW44bw?oc=5",
+          "published": "02 Dec 13:26",
+          "channel": "Google News"
+        }
+      ]
+    },
+    {
+      "ticker": "ARB",
+      "name": "ARB Corporation",
+      "list": "Portfolio",
+      "count": 5,
+      "items": [
+        {
+          "title": "ARB Corporation (ASX:ARB): Why Did First-Quarter Profit Rise as Sales Fell? - Kalkine",
+          "source": "Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcWE2THR4dXlkTXhHV3pfMUxMelJUdGI0UFRyX0R0WDVfT29aUkZBMmM5Yl84aVdJdjVoamxqUTkyMkQxclVJSFpvOWVGQ3k5UlRUTTZzSE9lMGxRRm5WT3IyeUh5OUYwYnN4TmpWeXd4ZWJ1TVNqT2lXSjRnSkRfR2hMRUhCam9hdkpqbktEdGxnVWdEelo2bEktVE5WZlRiWTluMFg1SVAxWlRmZS00?oc=5",
+          "published": "04 Dec 10:46",
+          "channel": "Google News"
+        },
+        {
+          "title": "ARB Corporation Limited (ARB.AX) stock price, news, quote and history - Yahoo Finance Australia",
+          "source": "Yahoo Finance Australia",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKTVhkS2ktYXdYOVU2Tkp5TUM1SzJNX1h6bDlXZGwxZm5ZRWIzMnJXN1ZPYTl6ckh2OGhiWmVqcnQ5T2ZxcHk1clI2eTlyQzlpTTFubw?oc=5",
+          "published": "03 Dec 06:32",
+          "channel": "Google News"
+        },
+        {
+          "title": "CITIWARRANTS 11.6814 ARB MINI LONG (ASX:ARBKOD) - www.intelligentinvestor.com.au",
+          "source": "www.intelligentinvestor.com.au",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTEhfaFlGV3FqcE84WjRnbXZoMHRQeGR3WHo3Mmk0LXU0LXZVbkk1MlMyaGVESm5ybzdCTGRYZ1FxLXU4a2NnM0xNbTFQeTZkaDRBYjllVm5mODlaTFlKXzdWck9kOU4zRmxmbVlOVi02TnQtbHBQRERqSWx3dmlWTjdtbDNHS0xmYXpSUVM1b2hnc3hk?oc=5",
+          "published": "02 Dec 12:13",
+          "channel": "Google News"
+        },
+        {
+          "title": "What Does ARB Corporation's (ASX:ARB) FY26 Result Mean for Its 4WD Accessories Business? - Kalkine",
+          "source": "Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbnhYRFg3NVdDV2d3a3lnT1BERWxoRk1XUTJJZlFBOXN0UHB2VzJabENvZmJHQ1BOT2JMbEFVc2N5OURvX2E3WGFYZ19paUdDRjZUZXF2cUVOZEEwN0tXNzZVcUUydHRwMmJKZnBfZUNfXzVsbWNrRDh4MTQ4QUNJeTg5aVVNZ1MtMTUtOFltcWd4RDZ0cTFIOV9sZWNTV2dFcnJia0tiN1JxWE41NE1qNm1NZ2FOb2kzd21SZA?oc=5",
+          "published": "03 Dec 07:57",
+          "channel": "Google News"
+        },
+        {
+          "title": "ARB (ASX:ARB) Shares Could Still Trade Below Fair Value - Yahoo Finance",
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSU1QaV9VLW9ldlFMRVh4dTAtMzNYSVZRVWRYcDBCR2JYWGp4M295c3UzRE12VlhCQ0VXNmVGTTNvRHlEMDBickxZRF9hR1RrbllGdTB2MklGMGpNWld3V1hLQzA2MDJrWDR5MW5SbU1HUndoSEotNGgxZmJtcDU4ejJoY1ZtNno1cmY5d0hnMlRXcXM?oc=5",
+          "published": "02 Dec 18:11",
+          "channel": "Google News"
+        }
+      ]
+    },
+    {
+      "ticker": "COH",
+      "name": "Cochlear",
+      "list": "Portfolio",
+      "count": 3,
+      "items": [
+        {
+          "title": "What Does Cochlear's (ASX:COH) FY26 Result and FY27 Outlook Mean for the Nucleus Nexa System? - Kalkine",
+          "source": "Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObUw1bHRuUHY3djBPaXJfVjJaQW51N3Bkb0VTNmczU3dfUGlWYlNHN01UZlQyZFdnbTJtRW0xdjhUYXZpeGh6ZUtaYldpU1I2SVR0RnVsMUtNdW43Y2JhdXlkS080bnM3Y0Y3ZlRSTFVxUWZiU2NMZC1KREY0M0N4eWdWbGRqcWVhWUkxNHpyUW1pMGF1R3NlRUlEN0pfSm9EYW82a1lGOUtKbEdKLXlSVWcyTHBpd3UzX1QxeGZnbkNQX0QxeHo5NGluRnJNZw?oc=5",
+          "published": "04 Dec 04:59",
+          "channel": "Google News"
+        },
+        {
+          "title": "Cochlear (ASX:COH): ASX 50 Hearing Implant Leader Refreshes Its Board - Kalkine Media",
+          "source": "Kalkine Media",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbWFoWVZVazBxQnBwUG9OUERMZHN4d1RuSjdlNjltdUU2X0hOclNiUmNOazYzM0NNQmxOVlMzWnJ4TnYyLU1mcGcta2RYLVFkUnhWVEowbVBuN2wzQ1FJb2ZnLVF3N0JTNHBYNl83Wk4zMERBdmdWaUppQmt3Y1ZSYTFvYVVVXzc0OU1NZHdrRHhtZ1BsMG9jM1EyUm1uZUl5akppa1R6c08tYUFmeTR3Qg?oc=5",
+          "published": "04 Dec 06:16",
+          "channel": "Google News"
+        },
+        {
+          "title": "Cochlear (ASX:COH) Gains With Adult Implant Referrals in Focus - Kalkine",
+          "source": "Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNUxBdlR6R2ZKUVM2RjV5QWM5ei1fQnZ3S2VtaHRDQ2lDelBjYkRYejBEdmV2aEpkaFh6cG5xenFMU003cTk3SzJDenhNTEtlNzBIWWRlNDRDVkM1MVM4QThzUndhX2dIS0ZLclRKbTV0bzN6YmZmaTFxYWloa2o0Z05sYkE2S1BRdmJaNDdJcHpkb1JBUWlOWTBRcXNzNE0?oc=5",
+          "published": "03 Dec 04:12",
+          "channel": "Google News"
+        }
+      ]
+    },
+    {
+      "ticker": "WTC",
+      "name": "WiseTech Global",
+      "list": "Portfolio",
+      "count": 5,
+      "items": [
+        {
+          "title": "Do I rate WiseTech Global and Xero shares as high-conviction buys? - The Motley Fool Australia",
+          "source": "The Motley Fool Australia",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSjNIS3REaWxJSFdTMF9Qem1Sd3BjZVRDdXVLSHdTTlpSR3JKN0ZXQ3hqWWVTX2xKZS0tUE9VQTRFeGtEanJiMkxnemJmenlxOEgtOUY2Rno4bmtlS0JSNmp0cTgyNEhGel9sVUhFZURXYTVpb3R3N1JTOGpBZHUzVW1BNVdLMG91NkRiQU5Pb0ZmTzAwd283TzI0Sm90N2pGYkRz?oc=5",
+          "published": "04 Dec 01:50",
+          "channel": "Google News"
+        },
+        {
+          "title": "WiseTech Shares Consolidating Higher, Rally Takes Breather - TheBull.com.au",
+          "source": "TheBull.com.au",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTS1KejNsRWNxS1hieE1uZnNoeVJKNGtHV1BEelRiZkJkdzBibURUM3BQSFN3VGM0MWhiZWNwOEY0bElMOUdqWkhhaldtZGxfSV96endKaU0yRy00cWlqTUNHOFRVOXIyNUFpZUhOQjBuemlaQnhpam15TEladlJHMlRqSlRVcnFTU3k0QzdIOA?oc=5",
+          "published": "03 Dec 19:04",
+          "channel": "Google News"
+        },
+        {
+          "title": "WiseTech Global (ASX:WTC) Needs CargoWise Growth to Turn a Share Price Reset Into an Operating Recovery - Kalkine",
+          "source": "Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUlZOeHdHWnhibWRNU2duS0tFckNaVnJ6S3hEZWlkanVoR0hTWWxsWU5PMWk5Mm8tQXVZeS1FUXJDVWtmMU9rQU9idU10V0ZRQmtSTmplV0ZTRHhHeE15a2ZGZDVTcFA1aXUxeUhidmlMa2ZSTFd4YS1Pc1RyMnZ3MkxNQjdNNWY5OXdOaUVQLUxoTER1M0xPSk9oQnJOM2FMQ3U1dmtqMUhiTTZKWXVWYmt0Zm1WLW80MUQ5ZUFvSUx5RVZrWFZ6U3FPX2NRVmlVc3BLTnRn?oc=5",
+          "published": "04 Dec 08:39",
+          "channel": "Google News"
+        },
+        {
+          "title": "WiseTech Global (ASX:WTC) Shares Rise as e2open Reshapes Its Revenue Mix - Kalkine",
+          "source": "Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPT2dEbkpmWXZITDV5TGpMVnJHRHlQN1RyX2wxUE4tYmJGeWhRWmwzbE1HVGRiX0haTmpnQTQxOURYX3UxT1hkYV8zSjh6WEMyMTA2c2tHMHUwelN1UldsS3FGRVBLVE9FLV9RNGR4Y3I4S19lc3NWZEF4Rlowd21IRmFhZ2hYa0FjTDZsVTIzS0hEcUVWY3RKX1VvY1RpNVlCNmpBLWJpZmZVaHg3?oc=5",
+          "published": "04 Dec 04:19",
+          "channel": "Google News"
+        },
+        {
+          "title": "ChartWatch ASX Scans: Artrya, Wisetech Global, Catapult Sports, Generation Development, Megaport, Zip Co. - Market Index",
+          "source": "Market Index",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORW9TTFVldGxMZ25HTjFDLXZhYzRlUk5VNU9fakE0WFZ4a3liS0RoSklycTZnMGNsVkhMWEk1LVVscThnYnJ6eHVGUFhicEowTUkwc0dhT0RRVGt3Z2xwNWlfVVd6Ujg5NjRoYUI5YVhjWFA2QWRBb1JLdTRqU0MyemZPOG5OTkljTmVVVVBqU1I5YmhDZGUwSy1sSzAxWDdHQWswcHp0Nng1elVPUk93OVZHWmNKbE5pdXg4emZtZTBhSEVycVBwTlJGQjBhT2s?oc=5",
+          "published": "02 Dec 22:11",
+          "channel": "Google News"
+        }
+      ]
+    },
+    {
+      "ticker": "XRF",
+      "name": "XRF Scientific",
+      "list": "Portfolio",
+      "count": 1,
+      "items": [
+        {
+          "title": "XRF Scientific (ASX:XRF) Share Price, Forecast & Analysis - Stocks Down Under",
+          "source": "Stocks Down Under",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5DNjlHUDd3SlF4NjlkX3BCS09XNTlPREQ0RnBZX2NOZFJOeXl4MzlST244TXI5TnRkV0UwaUc2d0g2ejNJMk85dU5ZYkxMNHJCdVhKU3AwbWxtSmduNGpxMQ?oc=5",
+          "published": "04 Dec 05:54",
+          "channel": "Google News"
+        }
+      ]
+    },
+    {
+      "ticker": "LOV",
+      "name": "Lovisa Holdings",
+      "list": "Portfolio",
+      "count": 2,
+      "items": [
+        {
+          "title": "Lovisa (ASX:LOV) Extends Its Store Network as FY27 Sales Rise - Kalkine",
+          "source": "Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTjhfV2hXX0dRNmpTa29UdEV1UWNiUEwzNjAtcmFYRnFKVGVWNkNvNVJ4eVFGWWhSWTJFUlhmek5IRC1sZkVBRlplVTdESFBGZ1BNamdubW1sTUtXU0FIc1VvR1BKVjZqNXc2NF9DOWhlVzhXaWUyMExjY2gzZmUtdW5sSkZhYk1TLXBnb3hZUHZaTE1WdmtxcQ?oc=5",
+          "published": "04 Dec 10:46",
+          "channel": "Google News"
+        },
+        {
+          "title": "Lovisa (ASX:LOV) hands the CFO seat to the former Adairs CEO - Stocks Down Under",
+          "source": "Stocks Down Under",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5xMllhaVNKeXc0dDRkQk1HbGtOX0t0eWtJZDVnQ29PUWRiU0JjZXZnSmlXMVF2MUJCZlVPSmpYWk9kb0p1SWhNdnhibENiWkNMNGplSkxVY2lkVUhWLVhrRGFETkZ0QW1hUDEtSEFpMlJoSktRNGc?oc=5",
+          "published": "02 Dec 23:26",
+          "channel": "Google News"
+        }
+      ]
+    },
+    {
+      "ticker": "REA",
+      "name": "REA Group",
+      "list": "Portfolio",
+      "count": 5,
+      "items": [
+        {
+          "title": "What Does REA Group's (ASX:REA) FY26 Result and Dividend Mean for Its Property Portal Business? - Kalkine",
+          "source": "Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPalVPOXBscEVtal9lSHd5RmNYckN6TFNzaERMOXhXUnRrckFDUEk3c3NpZjNkSGFHa3l0NlNERURmVFppZTVDLWM4WUtlM0VKLU1JNUgxbllnQkF4QWlvWnFkU3ZEcmI3NmZ3WW93N3FRemhpVnlmX1QzekRwQXd0T24tS2ZodUdzVU5odXBsdE5QOWdKUkdwV2dqdURhSVZZWjBQS1p4bjFaY0diaUMxOWxPbDhFaGdlbWk0Q1Zta3RRcmlveG9RdWtR?oc=5",
+          "published": "03 Dec 10:19",
+          "channel": "Google News"
+        },
+        {
+          "title": "Instead of Westpac, I'd put my money into REA and these ASX shares - The Motley Fool Australia",
+          "source": "The Motley Fool Australia",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNW1qblQ1azRKeWxOcWZnMjBEYXZreklvSWIwbUdyM0ZjTnM2eVg1eUFnSjVPY3VLMEVudlBWc09aeWJ3VWRiSjljOGFrVjFCcm1GQm83aDgxV3BKU2ExOXJFMWhOcWhrdHFOYnlzbWJnblRCWFh6Q2hUbE1Ka0puaUk2ZEc4NndNZVBLdTdBNVJMWWhfVThNdzIzakZ3LWo1Znc?oc=5",
+          "published": "03 Dec 02:39",
+          "channel": "Google News"
+        },
+        {
+          "title": "REA Group (ASX:REA): How Diverging Property Listings Shaped Its September Quarter - Kalkine",
+          "source": "Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeXhwQXhoSkNDOTU1TUZZbGR3alpKdFhCMGtMTUtCM2ZfRVljbUxVUDlZV1NRM2NmT1pVUUhTd0dDOUt6Q2UwVGY4N25CQ2JySExWSDFnTHhuMFRjV09aMV9HSFdINmdFR0R1Zk4tQzJYSVNiTC04aWtIbldEdXlfV09HSVdtWDBsVkwwaG4tck9hSl84QV83Ny1BdGVwSDJpMjNJZUY5N29MSC14Z0FaY0NzT3cyT1VH?oc=5",
+          "published": "02 Dec 11:49",
+          "channel": "Google News"
+        },
+        {
+          "title": "REA Group (ASX:REA): ASX 20 Property Portal Keeps Revenue Engine Running as Listings Shift - Kalkine Media",
+          "source": "Kalkine Media",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSGR0THY3M1hwWjFXRnViRnVKb1JHQTdhbldqcVY1SXprbnhGczR3dXNNT1kyMG40S0lCZnk0amNLWTdIOEs1ZDlBNUpjRXFiandxWFRGck5DeGNRRXBET3FLWW94cW5TXzNaSnZ1UzA5UnNiYUtvZzJiYXpSc2xZWnpKME85cm54U3R3SURDZmNWdVRqY3BwcE1nQkt5bXNLc2tCZ3NGTl8zczhYdEhXWXRHRGtBZm1qZ2djX292eDlFYWFqYzNyNFNzQXZROFZv?oc=5",
+          "published": "04 Dec 04:09",
+          "channel": "Google News"
+        },
+        {
+          "title": "What Does CBA's \"More Sustainable\" Market Call Mean for ASX 20's REA Group (ASX:REA)? - Kalkine Media",
+          "source": "Kalkine Media",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRzIxZFZNdENjSU5UVkRCWkFxa0VvckMybkQ0bUdCNzR3NWZiTDBKWFYwTk1TRU84RjUxOUtUc3lFQklJcWJpc1ZRMXlKRHA1MmdpYm5QQlVIRWRnTXcyUU0zblBUclRvNUFyVXZIUERUcVE4VFBwM0szYXdsSFd0SXItdThScnBOa1NjaE5ISkFXcGdsZzhIQW5jN2xCRW9QZks0REFoZ0E1cjl0Z0tTbEJaN1JNQU5nRkdKNEp3?oc=5",
+          "published": "04 Dec 05:27",
+          "channel": "Google News"
+        }
+      ]
+    },
+    {
+      "ticker": "TNE",
+      "name": "TechnologyOne",
+      "list": "Portfolio",
+      "count": 3,
+      "items": [
+        {
+          "title": "TechnologyOne (ASX:TNE) Shares Edge Higher With Recurring Revenue in Focus - Kalkine",
+          "source": "Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOTB1aGVfeFlRN1lkMTRDdHhlNFdjUTRYYlRRcjYxRDJYaUlCSzVjZ2xudEVLR2VVcWdRRjVtVHZPbFJrU0xFZmVjS01hT2lHS1F3M2ZOa2JNa2N4UGJldHpIY0VYOGthU200eU5Ca1VsZzZGN1JsYjN6dXFfTmVLSW1IRE9DR0xWWjNsZFhVOENWT2pBOC1yWE9nZnJ3ZkVIU08tYVpxZm5rY1ZKT21F?oc=5",
+          "published": "04 Dec 04:19",
+          "channel": "Google News"
+        },
+        {
+          "title": "TechnologyOne (ASX:TNE): What Does the Shift to SaaS+ Mean for FY27? - Kalkine",
+          "source": "Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTVVrcFhqMkM3QTlXWWZWYTdkVXdreE9NaC13b0tWSFBPSmNWZ0RSeHRxc3JQZ3htWWlWVlVUNERYeF93ZVJhcG80dl8xRFBMTExTY1BreWtvR2h2Q1RFTTY0dzh6V05kajRWNmRtR3UwVXFMUi1Pd080VC10OVBIUzRITFY2WGUwQUFub3VxNjd5aC1rYUg0TGlTejlFMklONDY0?oc=5",
+          "published": "03 Dec 09:03",
+          "channel": "Google News"
+        },
+        {
+          "title": "Technology One (ASX:TNE): What Does a 2.3% Afternoon Gain Show When Tech Stocks Rose on 3 December 2026? - Kalkine",
+          "source": "Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOamlaTDBZMzRqblZUaWxYcEFPQm9zclpZeU1FSjMta1h4MVI4Zjk4RnU2NXJ0alVrSlNSQUNUbmYtdFVRRGJ4NjdjS2VEa1RPRmNDeW9LRzJGSHdsYk9QV3loMHFHOGpvR2tmREZudDhBRXI2T0tYREhGRW5nRHJLMU1aZjA3aUo0N1RwU0w3Q2ZpQWNwNFR3cXhxNW1ETnlKRkxmMk9KN29iMVhud01MNTdtMmo4VWJUUTV3M2FMZUFFZ0xBSGZOVmQ0eGdsMUNoc2c?oc=5",
+          "published": "03 Dec 09:48",
+          "channel": "Google News"
+        }
+      ]
+    },
+    {
+      "ticker": "SOL",
+      "name": "Washington H. Soul Pattinson",
+      "list": "Portfolio",
+      "count": 2,
+      "items": [
+        {
+          "title": "Washington H. Soul Pattinson (ASX:SOL) Shares May Still Be A Bargain On Earnings - Simply Wall St",
+          "source": "Simply Wall St",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOUVp3MWt6SlEwMW5KUjNPUENsS1UxZmw5OWNfU1c3S0ZPRXhKcmUyYVMxakVpeHpXV3VQRFZZZ0I2N0h3Y0NDQ1M3aTBtdnlTN0hINS1jdTdqRDN2UHp2bEYzd3kxWnFQRjdEWHduRUUzdndYQkhpN2loc01YNWxhdnJwc0hwY2l6X1ZfN0pCNjRVQXE2c1ZXaUFjRGhRVVlUZU9YZUdNaUpQeFVKN090YUh1VDZyRVlrV3V6MENvajRIakN3ZTlHQ2d0RUd6a3VWT1dFMnFMcW1WSG1WbjFpOHIxWHZoeVNHQXBYSjluYVFNYTV5NXfSAfsBQVVfeXFMT0dWZmJiSXJvdUo2d1V4N1ZsZXh4Qk50emlfanRwTXVub3EzRVlMR0liUDAtaUxKQVd0U2JOemZOcDV6SmpSaE1LTVVjSHdMZkxlajZPZmZFc0xhUGFsWElkREhHODlTa2ctd09yY0ZkRDRCckI2M1VtU1ZBeXJXdEotWUo0dG1QLXFURE92WnNNODZVMlk0MGltZDBtelAzbElPckdKTEt6dXdCbG9HQUk2Z0V5TWk1NzBGWldOWjBrX0MtbjlJd2pfZGdLSG5WeHdQTmtUSi1EZ2RFU3FzNW53TE4zUFFzanYtc2t1a2tRTXQteEI1SXpoQXM?oc=5",
+          "published": "03 Dec 15:14",
+          "channel": "Google News"
+        },
+        {
+          "title": "Soul Patts (ASX:SOL): ASX 50 Diversified Group Extends Its Run Among ASX Dividend Stocks - Kalkine Media",
+          "source": "Kalkine Media",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUGRlLVJ4THBYYmV0REtsZ18zR2tlTU9fRGJJMUZrcjNRSDE3UDhYNC0wNndqT01YYmtJekIzNnNJTWw2WmtrYVFYamVib0tGaUtjTnNVR2YyZTkxU2lZNFc1bjVjNGRCeExJZzQzZVB5TWljTnpSTDUxd3ZEcDAtS0xTWjctblFaZXZwT1hldW9tNVQ5Umt5ekNmanRtcjhkOW1QNXJIQzBHa0JycjZId0VrdlNNU2d6MF9uRHQ3Y3pUUVFtVDZz?oc=5",
+          "published": "04 Dec 06:34",
+          "channel": "Google News"
+        }
+      ]
+    },
+    {
+      "ticker": "SDR",
+      "name": "SiteMinder",
+      "list": "Portfolio",
+      "count": 3,
+      "items": [
+        {
+          "title": "SiteMinder (ASX:SDR) Shares Slip With Hotel Transactions in Focus - Kalkine",
+          "source": "Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVHdnVU1vcTBvLUstdXd3MXVhRVhWSm1lc3R2NnlkdDFWWGdrZTNHVHZEUVFxcWZsMG9pUGJ3X3JhT3lpT3Zpb05JS3BDV0JER0hhWGJWV2poV3I2d003VjRsQmR4ckVEVkloOWFINkJkejFFSkgzU1QwQlI2ZVQzS1hadzBxTmx6VmRtM1I2eVVBZDdOUXNEWlFQcGllUllYb3F3?oc=5",
+          "published": "04 Dec 04:37",
+          "channel": "Google News"
+        },
+        {
+          "title": "SiteMinder (ASX:SDR): How Hotel Distribution Is Evolving With AI Booking Channels - Kalkine",
+          "source": "Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTm1QUzVkalJYTThPMzl5LUxhYVlaLXFoTjRLMjFuejUtcmx3NVdXY0RyQmlVcjhDU00yN0VoT1p3ZGRUTWJYN1QtOGhpektoX053MURjTW01X2hsc1J3MlBBTmd6VDIwN2RLM1JrcFJOWGRwelowcHk2SjlQZmlVdjVSR3JKRDU1b1AwTTA3eFRzaVF1VHhhcTFidlJpeVU1cjRiUWZiWWVOZXNEZ0lrTVZB?oc=5",
+          "published": "03 Dec 09:03",
+          "channel": "Google News"
+        },
+        {
+          "title": "State Street Corporation Ceases to Be Substantial Holder in SiteMinder on 2 December 2026 - Kalkine",
+          "source": "Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVHd0bm1ZVDRTOTg1U05mTnA5ZFlkbE1HX1AtMDdETGVXQ2Q0aVlxd1dsTWZoeXQ1MWxMQktFQVI0d2d4OC0wOVNhWmhpTHlBMWJkQkxlLTR3R1ktSTRZUXhrVkV2UVhUNGJDWHlSUzhvNFNMYllDUW1Jb2VJUWZJdVZEdlRJOUVrbnZfbVZVZXR5N18wektDM2xNajBfZXpCZS1zUzZGRHdBYXpRMjBvTm1jMUNSVGhrUFBndEZuT1BXNzBibkp5QkFZaw?oc=5",
+          "published": "04 Dec 08:43",
+          "channel": "Google News"
+        }
+      ]
+    },
+    {
+      "ticker": "OCL",
+      "name": "Objective Corporation",
+      "list": "Portfolio",
+      "count": 4,
+      "items": [
+        {
+          "title": "Why Objective Corporation (ASX:OCL) is in focus as the government software group adjusts to life after its Defence contract - Kalkine",
+          "source": "Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQdkFNUW5fbl83Xy1udFpEQTRZTS1Tb1dHb0dWRXFid3pQdmxfd2xJNkFsOVVqUGhuV0JuSXJxMTlqLTlCdkV2QUFseDB3UlpjdjdtWlcyb2xzWFVKYmEzdF82YU93Rk05OWJhTzhpUkZ0WWM2SUdyUVZqbW5UcVdHQ01KOGdVSzloZTRaVG0xVldTUXFqSG1tdlFjMHZQREVacEd0eUVISVVnT19TYUZuUC0teTdKX1ZqSmgzWGpRZGhpSXdXOGh5Vi1lNnpBVDctZHZ2TldfWGtWTjIyYWNYVjJnaUpZbFpTY1AtNWlWVTk?oc=5",
+          "published": "04 Dec 07:08",
+          "channel": "Google News"
+        },
+        {
+          "title": "Objective Corporation (ASX:OCL) Shares Rise With Subscription Mix in View - Kalkine",
+          "source": "Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWjZIazRRaFA2VWE2bk95RTd0QUpndGMwazA0MUhaTXctMVhXZVRqdFhwU2FPa0lpaXhWMHVLcU5ObVBTOG9YSTMxSXU4d0s4cXlLNjJmWHZrRi1xR0JXUVJpS1B2b1I4R3J3OV9TWjlQbFBIbUVmeWVoOW41YmVrbnlpdWZ0a3p2cllFdWJZMWFQMHp1WWlrZUtsemFudE8zOUtQTGdsLW1Ba2Y2eVE?oc=5",
+          "published": "04 Dec 04:37",
+          "channel": "Google News"
+        },
+        {
+          "title": "Objective Corporation (ASX:OCL): ASX 200 Government Software Group Resets at Its AGM - Kalkine Media",
+          "source": "Kalkine Media",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZnQtdDhjSmhQN0lJS3dGbXZNbzZLaDViaWpuMTNQWm81enFMcllGVk02TmRyQTViNHpLQnBTMy1GV1luVnBtbkRreXJRamY2U09QWWE2Y1Q5X1Y4RE9xSFFxV2RNcXk2YmRJNVFrWE1UNkd1NEV3Qy1nRVBiR3BBQ2JlU19KWnlNekNoUGp0d01jbjZDQnd2VHQ3MVpqVWF6a1ZIekUtVmdyTVpLUUZNN3hEUkhDakdhaE4zclB3R2czX0dY?oc=5",
+          "published": "04 Dec 05:57",
+          "channel": "Google News"
+        },
+        {
+          "title": "Objective Corporation (ASX:OCL): How Digital Planning Tools Fit Its Subscription Strategy - Kalkine",
+          "source": "Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYXJMaktVRWRLbi15clNqY2pxTjhWMkR3aHpWWWkwWktTdHZnVHBGSnVyZ1VyVGxCc2txUTNWLWRLeF9RaUo1MG1RT1dVSXZmdDk2SG1md3dHYmVzX3Jka0pBbFBybjZvdHp4dGhLZGRoSkZnY0p3bXdYcmdOSkktcVIzYlBTM2p6VTIwdVItdGF2LVdnME5FVUIxUVNXdXpXbFZmV0pSbTV0ckpiTDRuOS1GWmpRV0R2bmNraDEwZmEtdw?oc=5",
+          "published": "03 Dec 09:03",
+          "channel": "Google News"
+        }
+      ]
+    },
+    {
+      "ticker": "SIG",
+      "name": "Sigma Healthcare",
+      "list": "Portfolio",
+      "count": 0,
+      "items": []
+    },
+    {
+      "ticker": "RMD",
+      "name": "ResMed",
+      "list": "Portfolio",
+      "count": 3,
+      "items": [
+        {
+          "title": "Resmed (ASX:RMD) Shares Edge Higher as Sleep Devices Drive Revenue Growth - Kalkine",
+          "source": "Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQelBrUDRWSmhoa1BjZnRYWlVBWk4yVTN5TF9lVnNzdFRMWkpTeXdlOTZ2SE5FMjlZNzdhVU1UME9FdmxVWk5hZ2RSaHBlQ2dnM1dIdi1xQzBoeTIwQm1PeGs1V25LajFxZlNIYUVlcXpLSVQ3YjFrdGZWSjhjUUtHVi1GdkkyUkNlRkhtZDF6dHVKdzFUNFd3b0NmeWlGSWN3YndkM1J0dUd6T2VSWFdodFdB?oc=5",
+          "published": "03 Dec 04:12",
+          "channel": "Google News"
+        },
+        {
+          "title": "ResMed Inc. (RMD.AX) stock price, news, quote and history - Yahoo Finance Australia",
+          "source": "Yahoo Finance Australia",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE40SUdMSnFfTGdyMHVicWtSdFhIVXBJc2pDWjlWTjJMMzlVTVM3Sl9JdGxQOGJDUGIzUzU2alRnNEJGakJBeEtuMFdmTlI2WVpQVXRFTQ?oc=5",
+          "published": "02 Dec 20:07",
+          "channel": "Google News"
+        },
+        {
+          "title": "ResMed (ASX:RMD): ASX 20 Sleep Health Leader Resets Executive Pay - Kalkine Media",
+          "source": "Kalkine Media",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVlZRUEpId2kxMVk0ZXNMZ1F0Ujl4UGpYZ0VqajFZakhXYzZSekZBU2ExdUhzT3NpZUp2Y3ZyVlM1dXU0SXBRbXRSN1BkV0UzaDNJcUR4T21UMF90bjR3LUI0Z3FLUndOQlhZV2EtWmlUSXFDQ0JVRHMyRmFSOWlHbjJ6ajFyaDV4cEZqNWtBU1JlSnhEUUcwUEMzTGp3NWJyQjRSaXpfLWc?oc=5",
+          "published": "04 Dec 06:21",
+          "channel": "Google News"
+        }
+      ]
+    },
+    {
+      "ticker": "MFF",
+      "name": "MFF Capital",
+      "list": "Portfolio",
+      "count": 0,
+      "items": []
+    },
+    {
+      "ticker": "SHL",
+      "name": "Sonic Healthcare",
+      "list": "Watchlist",
+      "count": 2,
+      "items": [
+        {
+          "title": "Sonic Healthcare (ASX:SHL) Shares Ease With Earnings Guidance Holding Steady - Kalkine",
+          "source": "Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMl9WWHVNSENzNU5hRnhqS2daUEtJdmtyWVJtRENMd2xrNmRWRW9SclZ6UjJIeHl2bHUzbDNyOGhOaFJqS2hJaURPX25WOXRmRF9qa01mczFzZU1ZWkdQUWMybldpbUx3NS01MWl5Qk1iYi1qRnVSeDFRdWI1LThKWDZUem5wNnRhZEc3UlI1VENPZHJEcTBSdnBKc29BcnhjZXM2RzUxWXpJVEdzdWZXeV8wYnNGSm9T?oc=5",
+          "published": "03 Dec 04:12",
+          "channel": "Google News"
+        },
+        {
+          "title": "Sonic Healthcare (ASX:SHL): ASX 100 Pathology Group Lifts Spirits With Its AGM Update - Kalkine Media",
+          "source": "Kalkine Media",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeGtGOUY4Nmw0YWFFTzFuRXRLcGUzYVlHRlhESktGWkVCNjFoSnZkUGlyRkp6Ym5uVE8wMFR4Qk1lc1E5ckVpRXZUTTRRWmNPaXNjeEhVR29qNXE5V1B5bHRON18wLWgtUFdlc1FZbzVOWGpfWG56RGRHNWFjWkljZVlCM0lCX3FQcHdHXzVCUTlhbndaN2hibmFxa1FvLTNRUjVBeGN0eG90X0tQSzJuNVdIZ0tDcEs2SnlXakhsOFRUYklGakE?oc=5",
+          "published": "04 Dec 04:36",
+          "channel": "Google News"
+        }
+      ]
+    },
+    {
+      "ticker": "APA",
+      "name": "APA Group",
+      "list": "Watchlist",
+      "count": 5,
+      "items": [
+        {
+          "title": "APA Group (ASX:APA): Why the Bulloo Pipeline Matters for East Coast Gas Supply - Kalkine",
+          "source": "Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVFNhVThPSjBndi0wcGY0VVJJTDY1dEhIbEhSTkt2b3BtUEROeFdxNkhzVGJ3WmR6QlZVWnlIODZpOWlhckZPb1prakJlYi1XT21RWEtwb045Vk9uOWJQWGJ6Tm13WnE2ZVAwZTVNRmRSSUtuY25mSjJCckdTSkJ5S3d6TldPZXpnRUxNU0E4Y3l6SHdUUmRjOWs1ekxlTnZSeVJMWGtpWnl6b2pzU3BhY01R?oc=5",
+          "published": "04 Dec 10:29",
+          "channel": "Google News"
+        },
+        {
+          "title": "APA Group (ASX:APA): ASX 100 Pipeline Group Faces a Fresh Test of Its Growth Plans - Kalkine Media",
+          "source": "Kalkine Media",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRHo3WTBUTHpJZUxLakM3LUFXcGdIR0s1ZjZxaUZoSDRPQld0QTc5LUJ3OUpoa3VNOVpSNGxFNVNORVc0Q054TVpGTWJwbjBsNC1nMFZ5cDlkdk1FRVVKTnFsYVZzOVllZzZLcHlxQXZGT29URnE5dUt6Q2dCUHdDTFBQX1ZQbnlwUFFlRFpYTGtwVVRWd1Jhenc2TXJhMi11UWh0T3dvbDRhcG9YWE1mMzdqaWllUXQtTkpBVGcwNkl2VUhseWRCdjFLajRBUXUxWkI2ajdnUFI1WURZ?oc=5",
+          "published": "04 Dec 05:15",
+          "channel": "Google News"
+        },
+        {
+          "title": "Buy, hold, sell: MAAS Group, APA, BHP shares - The Motley Fool Australia",
+          "source": "The Motley Fool Australia",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZjliWkh5dUFxbVFkSlR6ZV9sQ3FrcF90M21FeGhmaGRGMS1kaEFpOXA4bVRrQUk0X0gtX3BSUzJWeUprUXU3SkI1eWxLTDNwOFRyZUs3TFdDbVE4WVo3WDZiZjB2dXBkbUxZajlCV3dyM1k3bzBxaHZXZE1WLUVfOA?oc=5",
+          "published": "03 Dec 02:44",
+          "channel": "Google News"
+        },
+        {
+          "title": "APA Group (ASX:APA): What Does the Bulloo Interlink Mean for East Coast Gas Transport? - Kalkine",
+          "source": "Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTHJUcEc3RU9HemUxaWF3aGNyOGlyMDdhbm9QZ1JLY1dma0J5Y0xLa0plMGY4dmNxaDl1cHMzLUJXVnk2LTFYR0hCOGlGMkxfQ1Q3MnA1RzJJZ09wZzdNOUxxbnFhUG10LVZLUUtfR0Z3bGFGaU1QUWl6el93U1RETTlEZXNONUh6QnlCdkpHVG1IVUhLeHUwaG1jb3RqQVF5YUhMRUpOZlVIeXNtQk1FcENoQnVqcEdzSWFB?oc=5",
+          "published": "03 Dec 11:11",
+          "channel": "Google News"
+        },
+        {
+          "title": "Rating Cut: Citi Downgrades ASX 200's APA Group (ASX:APA) - Kalkine Media",
+          "source": "Kalkine Media",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVDNLMS1LdVZYNFR5ZGN1STRjNWJPR3BWb0Jjc0ZrSHpjWGE4Ti1hNEdOVmU3YVk0ZFN3SFNpS21GUDFuSm1LWGZwdzdFQm9KanF0X2xwMlExOWU2T3JzRWQ5TTNSZVpnclhGZUhyM1l5OVFjN1pqc3ZkVkJreldWT0w5TGJrbWhyNFVVTmw0M1c5WlRvRlA3TC1fbEF2c3BkRE9xYTI1bWNKZHhNQnBYMENXS0x0RlgwQlE?oc=5",
+          "published": "04 Dec 06:42",
+          "channel": "Google News"
+        }
+      ]
+    },
+    {
+      "ticker": "NHC",
+      "name": "New Hope Corporation",
+      "list": "Watchlist",
+      "count": 2,
+      "items": [
+        {
+          "title": "New Hope (ASX:NHC): ASX 200 Coal Miner Adds Hybrids to Its Income Story - Kalkine Media",
+          "source": "Kalkine Media",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNGlLSzV0ZGJGR0lkNEVMSVJiZ0dpVlhYZ2dGV1ZlR3p3Q2U3d2pEUlBNYTlYWUFmbnlDMWpPVXJtY1FDcXJEdkVuT2x6R05ySTBabU1BcF9sajJhcUM4cE9hX3kyRmFtckwwQ1ZyUlhPdHVwdUE1SjdUVnNjUHp6WnRKa3pkLXF6Y0p0QW5DaTVrMXJqME5DMW9qbEpkemRzaTdyQlJFVHVUcGZJY2IwQQ?oc=5",
+          "published": "04 Dec 04:15",
+          "channel": "Google News"
+        },
+        {
+          "title": "What Do the Malabar Scheme and Hybrid Securities Offer Mean for New Hope Corporation Limited (ASX:NHC)? - Kalkine",
+          "source": "Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVC1vc1B5c2o0b2pBc3BGbmxIZkNWVU5vanhOa3g0clV1dFgxV3lSYW1zZVZ6bnphT1d4bUhwYUctM0JxSkplV3pKU2RfOWhJM2FLX0o5NXBweHY0bjVyTU54eUVIUFEyZVpoWUNUSXRTbE9FcGJtTjF2NGE1UEt5Rl9MRmlGTHN1aWtFMlRzZkhoWkl6bTA0bFpVNDltdGpRdm0ydm9walpaT2JERzM1VWhmLXBURDMxXzVscE5VY015aTNjRjI3QVc5RFlCSE0?oc=5",
+          "published": "02 Dec 11:46",
+          "channel": "Google News"
+        }
+      ]
+    },
+    {
+      "ticker": "JBH",
+      "name": "JB Hi-Fi",
+      "list": "Watchlist",
+      "count": 5,
+      "items": [
+        {
+          "title": "JB Hi-Fi (ASX:JBH) Faces a Christmas Test for Its Valuation After Black Friday - Kalkine",
+          "source": "Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZHluWmkwYUZMVEJPVlNKM1ZXTjh2bURNQmJJRmdQbERjNGktVy0yN2RpMU5ZLWNGRF83SHlMWHUwVDN3bmo0bGhZd1R3RGxUdVI1Qm05dHFSWmM5WDB5c0FIa0VLeHNKNTg2TUNhVjcyZjlPVnJUaExjMU8wWmw4UTJCRDBkb05mVzdHdVRubkg2OVRtUGxjVUVYd2tQUFljS3E4TmtOcWdwLWZPSll3?oc=5",
+          "published": "04 Dec 08:39",
+          "channel": "Google News"
+        },
+        {
+          "title": "JB Hi-Fi (ASX:JBH): How Is The Good Guys Preparing for a Leadership Change? - Kalkine",
+          "source": "Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZXd6VDg0WjBWR2stdU9zai1LSzJXenNlanZmVnRWUGxfLWloaUI1UXAySzRJMnNkQWpod1E5ZHhXNGJaY2Y1dUFtbnN0dzB5NGN0MlZVVGhqWGtpRTgwa0hhV3VyQWJncHpVM19EazNFM1lsRnB3dHhzZTVHNzlxRXkxYkZqMlloQUxrVjN6WmwyV1BoeXViM19YNWZkOUpfN2Mwdl9RSWM?oc=5",
+          "published": "04 Dec 10:46",
+          "channel": "Google News"
+        },
+        {
+          "title": "JB Hi-Fi Limited (JBH.AX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "source": "Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9OMWMtN2NJYmNuMXVpc3ZMMFZLa0d5MVdPUnV0enRwamhTMjk1N3RhQTZlUFYtM3hqX3RPVncwUlZYRjFuYmNIU3ZYN0dxUThGLXVJcw?oc=5",
+          "published": "03 Dec 01:57",
+          "channel": "Google News"
+        },
+        {
+          "title": "CITIWARRANTS 34.6052 JBH MINI LONG (ASX:JBHKOC) - www.intelligentinvestor.com.au",
+          "source": "www.intelligentinvestor.com.au",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdERWTDEwNGZhdjJabE9wME1aRXhDSmFZcEpIV3oxSndTdzU0aDRiMmxhWk9PMFRxWHkwSUlQMHZINUN0T1otekh5dEpfYllmN3ZJNFBIX2x2MTg1TkxyVXNLVmlnMGFHRGxHMmJ2dVE3a0FzUFZJcmZsRWpEclVJcmZYZkF4YjVDMHI1c1NTNWFlQTQw?oc=5",
+          "published": "03 Dec 18:44",
+          "channel": "Google News"
+        },
+        {
+          "title": "CITIWARRANTS 37.0773 JBH 28-FEB-36 INSTAL MINI (ASX:JBHJOC) - www.intelligentinvestor.com.au",
+          "source": "www.intelligentinvestor.com.au",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNY0JzVnV0Z0o0U18teWtTdG5PUHJNczE5M3B4UHVKQzBLRVdIeVNia014UGFZanZkb1VILXB4UmNzM0ZROV82QmEtNHEwTkZ5ZFJoYXJKQXdJY3p4RVJCN1NTRTRfbWpxVkRaZlAtUEYzVGpNRDBYRXRtOThqdzJMZS01M2o3dmkwakY5RVFRYWJfZ0ZnOTBEMnlFRDBRRVVQT0syNQ?oc=5",
+          "published": "03 Dec 17:29",
+          "channel": "Google News"
+        }
+      ]
+    },
+    {
+      "ticker": "4DX",
+      "name": "4DMedical",
+      "list": "Watchlist",
+      "count": 4,
+      "items": [
+        {
+          "title": "What Does 4DMedical's (ASX:4DX) Latest Quarterly Update Mean for Respiratory Imaging? - Kalkine",
+          "source": "Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPY2hIeUZiS0xxaVVDMk5BbDNXRXRXVklDTjVKYm5Sd0kxTWNnc0FoZVVTMFFLWlgzbDNmNjJGWFVXWDRMcWNrZjJheWdvV2MwWk14R20zUjdlRHVfSlEzTjhtYXA5eDdhWThScVJqVGNZeXJ3TlMxcHJKYkU4YXhfV2Y3RHJjamdadmJuTmM2SVFNWGp2dl9TV2JWWHdYaTJzN2lQcGFJY1FUVVdpV2FHX2c1THA4UVJPMkFYR0NuNA?oc=5",
+          "published": "04 Dec 04:09",
+          "channel": "Google News"
+        },
+        {
+          "title": "4DMedical Shares Jump 7%, Test Near Term Trendline - TheBull.com.au",
+          "source": "TheBull.com.au",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdUFCODlNMFV1MGlmMmEzSC1jdmwtaWVaUUJVblJhMVV2WVl2VUxVcUZzTGtiMEg2M0FMNkl5MHBrLXBocUs0MmFKLWRmVnVXZDB4ajJqVm5Nbk1JSDhtRnBkUlBxYlVEZ3RiX0hwNjJmWURZM09fWmszQ1NPaF92cU55aw?oc=5",
+          "published": "03 Dec 08:33",
+          "channel": "Google News"
+        },
+        {
+          "title": "4DMedical (ASX:4DX) Jumps as Lung Imaging Software Reaches New Markets - Kalkine",
+          "source": "Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbFpmZlY2MUZXaTJfRVo5UC1yWGFNWWsyVmRIZVFKWEVZRmZHcVdybzJTeWMweWNERFM3NlVRVm9Xc1JYOW9PNzBVUFZtbk1uYVNVNzNzZkd1QU9iMVk0MGRsUG11S3RiUmZJdzZOSjR0WjNZSllrRUVvczlyQkxUVE5QenZSNXNuQzZWQV81SmhKU0I0LTBKUkVvZmhvMm1zeURrWkFUOGktUQ?oc=5",
+          "published": "03 Dec 04:12",
+          "channel": "Google News"
+        },
+        {
+          "title": "Why Are 4DMedical (ASX:4DX) Shares Up 7.83% Today? - Kalkine",
+          "source": "Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUDhzLW1qXzZxYm5kaGpYam5wY3Y5MDRuZHJ4c0Z6M2dMUDdyUFQzRElNTVZhSFFBYXRhQjdCVGQyTEtjTll6UXpOclNST0JrckZnNFRsUVhqbjhkMmt5SE5ueFJVTTRDQjl5Qjltdkh2bEpWTVpPa3I0aDY4V05wSVZHNGdSakNkRDJB?oc=5",
+          "published": "03 Dec 01:42",
+          "channel": "Google News"
+        }
+      ]
+    },
+    {
+      "ticker": "EIQ",
+      "name": "Echo IQ",
+      "list": "Watchlist",
+      "count": 3,
+      "items": [
+        {
+          "title": "Echo IQ (ASX:EIQ) Commercial Rollout and Leadership Shape Its Next Phase - Kalkine",
+          "source": "Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUjhfOVZNMnN5cENNYldvWHJFX2RFOGduaXVjbXI0NmY3RWtlSXIyNXZBXzdFbEJBU25HTnJxMlR6RkJXMnBySHBoWmxqbkduN3gzdTZtQkhRNkFCMWdhNWRyZXBWdUY5NGw5S1pwc3NvY284X2lGcFUwbnJlb0Y0UnRPNzhPVFVDYnJNeFFJVUlXY3VEcE1lSGh0VkE5TWotV0tBa1hOSWpXZkt2?oc=5",
+          "published": "04 Dec 04:37",
+          "channel": "Google News"
+        },
+        {
+          "title": "Echo IQ (ASX:EIQ): What Comes Next After the EchoSolv HF Regulatory Decision? - Kalkine",
+          "source": "Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdndVS3NYOEc4dmxDeVVCQkpKa0JCMGsydUhHeHpIWW5BUy00UTdjQnd2eTUwel9aeTNUX1dXTlB4SHFBUmhpWWhZZUw3OC1sT3hpYkJWSnhDYnpiWUFTbVEtbWpGQThUQnNlYWVwbkNQME9ESkJQZFJ1UjlpRnZ0Ykg2eC04bHd3SEc4R0xjemVvUWl3VE5BaE01NzJBM3EwXzFRVVRRUzJvZFhVRExlVg?oc=5",
+          "published": "03 Dec 09:03",
+          "channel": "Google News"
+        },
+        {
+          "title": "What Does the FDA Pathway Update Mean for Echo IQ Limited (ASX:EIQ) and Its Cardiac AI Platform? - Kalkine",
+          "source": "Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONzFqQnVINEp6cWJFZl9tR2pGd2t5M1NIaHp2WUNNOTNtUUlWS3JDOGJOLXhZeXFmbjUxd2twSzF4Y0xqY0FHNV92cElRTVNHNi1DY2Z0MUVnMFFIX3ZjcllDYS0zWFFPWFVrRTB6d0dXUkpJRGo0VnJ2dEZzVEJsbGRfU29DMVBGSTRTcTRBUGZFN1lHQWNoYWZ4Y3phTmN6SWtXMnBaeHZ2cDRPX2hnc09NdlV5bXB0R24yd19LbWtTWGRFcmJ5bjlJMA?oc=5",
+          "published": "02 Dec 11:55",
+          "channel": "Google News"
+        }
+      ]
+    }
+  ]
+}
