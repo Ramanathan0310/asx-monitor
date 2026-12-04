@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-04",
+  "total": 31,
+  "hot": [
+    {
+      "ticker": "ALL.AX",
+      "name": "Aristocrat Leisure",
+      "list": "Portfolio",
+      "data": {
+        "price": 67.43,
+        "low": 44.18,
+        "high": 67.79
+      },
+      "dist_to_high": 0.53,
+      "pos": 98.5
+    },
+    {
+      "ticker": "APA.AX",
+      "name": "APA Group",
+      "list": "Watchlist",
+      "data": {
+        "price": 11.54,
+        "low": 8.445,
+        "high": 11.62
+      },
+      "dist_to_high": 0.69,
+      "pos": 97.5
+    },
+    {
+      "ticker": "SOL.AX",
+      "name": "Washington H. Soul Pattinson",
+      "list": "Portfolio",
+      "data": {
+        "price": 48.91,
+        "low": 34.78,
+        "high": 49.43
+      },
+      "dist_to_high": 1.05,
+      "pos": 96.5
+    },
+    {
+      "ticker": "MFF.AX",
+      "name": "MFF Capital",
+      "list": "Portfolio",
+      "data": {
+        "price": 5.34,
+        "low": 4.4,
+        "high": 5.5
+      },
+      "dist_to_high": 2.91,
+      "pos": 85.5
+    },
+    {
+      "ticker": "XRF.AX",
+      "name": "XRF Scientific",
+      "list": "Portfolio",
+      "data": {
+        "price": 2.17,
+        "low": 1.6,
+        "high": 2.26
+      },
+      "dist_to_high": 3.98,
+      "pos": 86.4
+    }
+  ],
+  "warm": [
+    {
+      "ticker": "CSL.AX",
+      "name": "CSL Limited",
+      "list": "Portfolio",
+      "data": {
+        "price": 196.0,
+        "low": 90.0,
+        "high": 210.65
+      },
+      "dist_to_high": 6.95,
+      "pos": 87.9
+    }
+  ]
+}
