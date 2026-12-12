@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-12",
+  "total": 31,
+  "hot": [
+    {
+      "ticker": "MFF.AX",
+      "name": "MFF Capital",
+      "list": "Portfolio",
+      "data": {
+        "price": 5.36,
+        "low": 4.221,
+        "high": 5.39
+      },
+      "dist_to_high": 0.56,
+      "pos": 97.4
+    },
+    {
+      "ticker": "APA.AX",
+      "name": "APA Group",
+      "list": "Watchlist",
+      "data": {
+        "price": 11.5,
+        "low": 8.206,
+        "high": 11.62
+      },
+      "dist_to_high": 1.03,
+      "pos": 96.5
+    },
+    {
+      "ticker": "XRF.AX",
+      "name": "XRF Scientific",
+      "list": "Portfolio",
+      "data": {
+        "price": 2.25,
+        "low": 1.561,
+        "high": 2.29
+      },
+      "dist_to_high": 1.75,
+      "pos": 94.5
+    },
+    {
+      "ticker": "ALL.AX",
+      "name": "Aristocrat Leisure",
+      "list": "Portfolio",
+      "data": {
+        "price": 67.67,
+        "low": 43.399,
+        "high": 69.0
+      },
+      "dist_to_high": 1.93,
+      "pos": 94.8
+    },
+    {
+      "ticker": "SOL.AX",
+      "name": "Washington H. Soul Pattinson",
+      "list": "Portfolio",
+      "data": {
+        "price": 47.74,
+        "low": 33.927,
+        "high": 49.35
+      },
+      "dist_to_high": 3.26,
+      "pos": 89.6
+    },
+    {
+      "ticker": "SHL.AX",
+      "name": "Sonic Healthcare",
+      "list": "Watchlist",
+      "data": {
+        "price": 22.13,
+        "low": 17.674,
+        "high": 23.044
+      },
+      "dist_to_high": 3.97,
+      "pos": 83.0
+    }
+  ],
+  "warm": [
+    {
+      "ticker": "CSL.AX",
+      "name": "CSL Limited",
+      "list": "Portfolio",
+      "data": {
+        "price": 193.9,
+        "low": 88.845,
+        "high": 210.65
+      },
+      "dist_to_high": 7.95,
+      "pos": 86.2
+    },
+    {
+      "ticker": "PME.AX",
+      "name": "Pro Medicus",
+      "list": "Portfolio",
+      "data": {
+        "price": 213.85,
+        "low": 107.225,
+        "high": 237.556
+      },
+      "dist_to_high": 9.98,
+      "pos": 81.8
+    }
+  ]
+}
