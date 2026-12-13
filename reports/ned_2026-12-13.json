@@ -1,0 +1,398 @@
+{
+  "date": "2026-12-13",
+  "total": 31,
+  "results": [
+    {
+      "ticker": "MQG",
+      "name": "Macquarie Group",
+      "list": "Portfolio",
+      "count": 2,
+      "items": [
+        {
+          "title": "CITIWARRANTS 101.9253 MQG 06-FEB-35 INSTAL MINI (ASX:MQGJOG) - www.intelligentinvestor.com.au",
+          "source": "www.intelligentinvestor.com.au",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYlg5TlQwLVd2NEV6ODR3RjhKMkw5ZC1jejRwVXhCUl9VS0xWdzdZb3oxY2luSGp5a2F6RDRGUjBsQ0RvakZzTUpPaVI4VmpNMmxuQkxiUzFTdDVuUGFOQm8wSlBWUDNLc19ma00xQnZGa2ZVWWk2MGVRcEpGdHI1SmNYZDJvY01tbzByRjRKR1VFVXdQZXF3VEZ1c2toNnFqaXJuMkZ3?oc=5",
+          "published": "11 Dec 20:25",
+          "channel": "Google News"
+        },
+        {
+          "title": "CITIWARRANTS 406.1395 MQG MINI SHORT (ASX:MQGKOW) - www.intelligentinvestor.com.au",
+          "source": "www.intelligentinvestor.com.au",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTmVNNWhuTy1PTlRKSWhFSndGbktQclZ2aHhEVDJtMFR3SEdJZklSSEg5LWhTaFpSVGpRSTVIam04S2s5RV8xS2NFTlltWXpULVhEV1Q1ZnNzeDlsN3VtRkh2LS1xMlBzWUhzYTJCM3pFdlpaRzdsSUVkbkdMeVJFZVFWME01amZINHd4T2l1blFwM0QzbXNn?oc=5",
+          "published": "11 Dec 19:58",
+          "channel": "Google News"
+        }
+      ]
+    },
+    {
+      "ticker": "LBL",
+      "name": "LaserBond",
+      "list": "Portfolio",
+      "count": 0,
+      "items": []
+    },
+    {
+      "ticker": "WES",
+      "name": "Wesfarmers",
+      "list": "Portfolio",
+      "count": 1,
+      "items": [
+        {
+          "title": "Wesfarmers (ASX:WES) Shares Look About Right As 49% Gain Holds - Simply Wall St",
+          "source": "Simply Wall St",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeV9wTmN4OWV4NHVKdk1UVFpBejR5VkdiYXN2Q2VSRkc3clpOTnBDV1Y2cmZTcGNZSUVySjl1dThERFU2b1ZLWlV6OGl5S2kwbnlNWnNIREl3NDlRMk8yWFlBc29TazJ5MHVoY0hqRElSRmhkQVYyeDgyR3ZfbXlNLV9hTlh0cG55LUNJZTRCelZRd3Vnd0NUWEJCM1hmVUtRdGVBSVF4N1M5ZWxYOUpQYkF2d3ZoM2NBal82UmxNNTBDVERPSExv0gHMAUFVX3lxTE5fOWNwMUdiY2JwS3dSemRsbVlKZnpjVDBxMG5aNnBKamxLSDZIVjFBTXNSOEdXVldmTUZCa0R2R1VvSU16VVpmeE05MURHU0E4N0RnMl8yejNsZUpEZ1oyMlMyeGZLSTVwbDZacVJYVjhwQlFHcGR6RFZPTTN1TWp2elZLWlVIRDgtanZ3ZjFzb1UyT3VTdzBGdlVOVGxNYjRTLWk3cHViemZ4U0ZVN284QXNkSXZGTnpfd3M1eUhDWHdSaU8xUXJ3eHdIaA?oc=5",
+          "published": "13 Dec 03:20",
+          "channel": "Google News"
+        }
+      ]
+    },
+    {
+      "ticker": "APE",
+      "name": "Eagers Automotive",
+      "list": "Portfolio",
+      "count": 0,
+      "items": []
+    },
+    {
+      "ticker": "SGH",
+      "name": "SGH Limited",
+      "list": "Portfolio",
+      "count": 1,
+      "items": [
+        {
+          "title": "CITIWARRANTS 52.8343 SGH MINI SHORT (ASX:SGHKOQ) - www.intelligentinvestor.com.au",
+          "source": "www.intelligentinvestor.com.au",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZGtFV3d5cUt6VVlMcTl2R0E3UDFLOUE0MHZrSU81NG1WbWdZMlRoZnNJYWFIU2s0alZZR3ViQlJpYzNwSEJVQlNPdnNwMkFZOC1rRGpBRE1NWXVMaEhhb2hDaWpaVEE2eEZFNUdNWm5Lc0pFN19FcExVcTlzbWlsVTFVV0JXeHNPdmlPMkoyMm1Dbm1UU3c?oc=5",
+          "published": "11 Dec 22:05",
+          "channel": "Google News"
+        }
+      ]
+    },
+    {
+      "ticker": "EOL",
+      "name": "Energy One",
+      "list": "Portfolio",
+      "count": 0,
+      "items": []
+    },
+    {
+      "ticker": "ALL",
+      "name": "Aristocrat Leisure",
+      "list": "Portfolio",
+      "count": 1,
+      "items": [
+        {
+          "title": "Price to book forward of Aristocrat Leisure Limited \u2013 ASX:ALL - TradingView",
+          "source": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRk9SUHVTbGVzalpwU04xY2M2Z3NoTVRxd1luS2lrQnpFZ1hZRWlBRi1pQ29mdnlLU01MMW5TbngzS1AyY2hFYzhmZk5YNE1SelczaS15UVdwcXdRRC1EbEpyZFRZbXFLMDZ1aWVrMW4yWFEtZEFWLU1xS3NwbDJUYnNocXlHLVFmUWNMd2RRSlA5QXB5YmRN?oc=5",
+          "published": "11 Dec 23:31",
+          "channel": "Google News"
+        }
+      ]
+    },
+    {
+      "ticker": "SNL",
+      "name": "Supply Network",
+      "list": "Portfolio",
+      "count": 0,
+      "items": []
+    },
+    {
+      "ticker": "CSL",
+      "name": "CSL Limited",
+      "list": "Portfolio",
+      "count": 1,
+      "items": [
+        {
+          "title": "You called CSL. You missed small caps. How your 2026 market predictions stacked up - Livewire Markets",
+          "source": "Livewire Markets",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPekR4MnpLNzRaaTc3TkZ0aDhmUDg4UU00QUl3eHpqVmZ2NXk1M05uSnlZN0lMTUhva1pKNFdKekhFeVRybnlMa3BKbktRbm5Fa2QwaUJiVlA1b081NDNLZUZ6OWFaMTA3ZzE1X05vcFpOMlZLUGRmLWhwNlBXWFFOczJ1REQ5ZHFfYUx6T0xsSUpxcU5KRXJCWVRZc2VRSGotYjNhOEl0RlVYR1A1aWZwQUhIQlpMWG1FZ1E?oc=5",
+          "published": "12 Dec 19:00",
+          "channel": "Google News"
+        }
+      ]
+    },
+    {
+      "ticker": "C79",
+      "name": "Chrysos Corporation",
+      "list": "Portfolio",
+      "count": 0,
+      "items": []
+    },
+    {
+      "ticker": "CAT",
+      "name": "Catapult Group",
+      "list": "Portfolio",
+      "count": 1,
+      "items": [
+        {
+          "title": "Can Catapult Sports (ASX:CAT) Sustain ACV Growth Above 20%? - Kalkine",
+          "source": "Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWHJqbWlEMzN0bzVHM003VmUwbUpyV21nYjBnZzJlaDJiT0wzRHpqMEx1b25VWHJlb2lkYkVVWS1qODNsd3BEWC0waTVQVWphUVZJWV9BWWZ2aVRRQ2dnelAyMDVhODNIMEJVMHRfVU5JWkhobTZIdUpJajY4S3gwNkxNZnQxajllbFV1RVNmbVQ0T3YyQWxCTQ?oc=5",
+          "published": "11 Dec 13:17",
+          "channel": "Google News"
+        }
+      ]
+    },
+    {
+      "ticker": "PME",
+      "name": "Pro Medicus",
+      "list": "Portfolio",
+      "count": 3,
+      "items": [
+        {
+          "title": "Why I think the Pro Medicus share price is still a great long-term buy - The Motley Fool Australia",
+          "source": "The Motley Fool Australia",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMHd4Rjk0cEQyLVlIZVE1VGx0SUFzUW1IMUxiMVhkVktza1kzam12Z2Njc1ZFRk5KZXduemZiSzZmVG5FR2NuVWZaOFRhMGk1eFUwa1VidjE1Y000ZUlwLWE1WHk3NVJTUkE3S21Cb0JENWppWHFJQ2tNZ2JzeHV4Wjh1dkNsOE9NcG9WUHlMWVZNUkFkYll0QXZYTUt3X1JVd0VpMWFGTzJYUQ?oc=5",
+          "published": "12 Dec 19:30",
+          "channel": "Google News"
+        },
+        {
+          "title": "CITIWARRANTS 107.9739 PME 28-FEB-36 INSTAL MINI (ASX:PMEJOG) - www.intelligentinvestor.com.au",
+          "source": "www.intelligentinvestor.com.au",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcHBadDN6NTc1MzZzWTAyeHVOM0tkaWRSREZfSDRXeHRUTjNqMjdzVmFsT0wzbWVfNTZuMUpINzBFWTRPTm9Ybm9oOXNJNzluQ05EazE0S1ZvazJxWUlHbFc5YVlxNEtiVlpvNlNxOFJBUlBOcFpITm16eEw4QUxsZWxwQmNhb3BtV25VMWYtZjBzcUJRbGFJYlJxSVdtVWxqZDl1OXpR?oc=5",
+          "published": "12 Dec 09:42",
+          "channel": "Google News"
+        },
+        {
+          "title": "CITIWARRANTS 154.1814 PME MINI LONG (ASX:PMEKOD) - www.intelligentinvestor.com.au",
+          "source": "www.intelligentinvestor.com.au",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLVBQcWJKdHVydE1udk9nQ0VHM295dlpOcndXVS1KZ2NFTDlQNFU2YXJtRWxBX25rd2pEcGFqUnF2VWRqYldGbkxRNjB0c21Yc0V1RFI3REdzeXVUMHdGQ3d5NGc4QkYxaDRuWmxhcTBZNTUyNG1NQkdRREJ1UXlWZ3VMa3hELS1aY3I3UlZURk9rZzdwa0E?oc=5",
+          "published": "11 Dec 10:36",
+          "channel": "Google News"
+        }
+      ]
+    },
+    {
+      "ticker": "ARB",
+      "name": "ARB Corporation",
+      "list": "Portfolio",
+      "count": 0,
+      "items": []
+    },
+    {
+      "ticker": "COH",
+      "name": "Cochlear",
+      "list": "Portfolio",
+      "count": 0,
+      "items": []
+    },
+    {
+      "ticker": "WTC",
+      "name": "WiseTech Global",
+      "list": "Portfolio",
+      "count": 0,
+      "items": []
+    },
+    {
+      "ticker": "XRF",
+      "name": "XRF Scientific",
+      "list": "Portfolio",
+      "count": 0,
+      "items": []
+    },
+    {
+      "ticker": "LOV",
+      "name": "Lovisa Holdings",
+      "list": "Portfolio",
+      "count": 0,
+      "items": []
+    },
+    {
+      "ticker": "REA",
+      "name": "REA Group",
+      "list": "Portfolio",
+      "count": 3,
+      "items": [
+        {
+          "title": "CITIWARRANTS 83.5949 REA 28-FEB-36 INSTAL MINI (ASX:REAJOB) - www.intelligentinvestor.com.au",
+          "source": "www.intelligentinvestor.com.au",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORE1HS3JFQmZOeGtDU2hKVlBVR1E2UTNEeWRiSEFYdHk2VnMxa1BCdW9fWGhFRWtDVG1tQWszb0pWcWZJQndXYnF2cGtYY3l6YWdFWFEzSlRVSFZPVGpmSnlZOC1DcERseU9zVlRKeERqLS16YWs3UnU2ZFloVXZyempwcHVtMWpVZGJZb3VSTnBRYkJrSDZnVW9LZ1p5Tk02VU16aw?oc=5",
+          "published": "12 Dec 00:29",
+          "channel": "Google News"
+        },
+        {
+          "title": "Melbourne sellers take losses as withdrawn auctions outnumber sales - Real Estate",
+          "source": "Real Estate",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSjN2X3huOEZiWnBwOXljN0tNODJwNWVaeWVjNWZkNlRwelJ4Z3dnbW9ZY1dET2QzakdId2oycWFuY2VaRi1LSnRybUNibER2blJROU80N0Y5M09ram93aXlWUllyYUQ5RHFMMi1leHdQaUd4bzk1M25PQU5Jb0VxdTRzRUtYMERkRHgzTENWNHdSM2tETExmeXpid0otSGFBaUNIZFhR?oc=5",
+          "published": "12 Dec 22:05",
+          "channel": "Google News"
+        },
+        {
+          "title": "\u2018Pinch me property\u2019: Victoria\u2019s most popular homes in 2026 revealed - Real Estate",
+          "source": "Real Estate",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMXU3czhVVFpTRmZpTDBKLXROS0RmaVkyUEs2NUREbXhFeTJ5VHl0VVozQXdjNzVBZHVXd3AwMXV3SHNCV0NRSTNWd1E5SkVPN3h4S29FbTBGRGZ5dDVxOVZYc1QzeDVnUi03azhfTkE5OER0SXhkSWh6WTdVNWdnNjBQUDg0LVdNbDdMSkg0d3JoV0dmaXVRcXVYNThqd0Y0?oc=5",
+          "published": "12 Dec 18:05",
+          "channel": "Google News"
+        }
+      ]
+    },
+    {
+      "ticker": "TNE",
+      "name": "TechnologyOne",
+      "list": "Portfolio",
+      "count": 0,
+      "items": []
+    },
+    {
+      "ticker": "SOL",
+      "name": "Washington H. Soul Pattinson",
+      "list": "Portfolio",
+      "count": 2,
+      "items": [
+        {
+          "title": "CITIWARRANTS 40.2576 SOL MINI LONG (ASX:SOLKOB) - www.intelligentinvestor.com.au",
+          "source": "www.intelligentinvestor.com.au",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdDlqRjQxME9LUHdjc2hGaTRZVlIySmwxN0w5Wl9qWUJSeUtmSklJT0tXRFNpc3VhZ0VLNWZaU3NVSlRTWElfd0dwYy10RVdiU0FtQVJfSkFQZDA3RjBGUU8xbmhrZzlCaTVGUHdiUkFVN0JZaE9qdlRtVl84RkpWb2tobkdORGlTY2lvbFlXVjVpeHZh?oc=5",
+          "published": "11 Dec 11:30",
+          "channel": "Google News"
+        },
+        {
+          "title": "Washington H. Soul Pattinson (ASX:SOL) Shares May Still Look Like A Bargain - Simply Wall St",
+          "source": "Simply Wall St",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxObkR5eEFNaF9XbUFHUEFEZF9hc05oQmxIcXdVS1RFQ2NwU2ZYd1dtNEs4QVVpdzFfd3NPcEQ0aXBRQldoR1RRbXo0aVZiSl9fX2NYZlpLTHlyS0N4Sy1RSmxqQ25YRzRFQ04wTUhfdW5pcmhGVFFsVm1jV3c3OC1Id2FrRHBQbmJieDhaQUIzdTFrZS1GNWwxRXNWcGRpbnl4dmxpNDdNd0V6a0RNTzJHSThDbkFCSHphd1p5UGpHVnd1QmRfVHp4Qi1BTzJ5WUFtaDJoZmY2OXVHanFiWWpBWHEwcmxwVDJFTGg5M09ycTFoSkd4NEHSAfsBQVVfeXFMTmpPUHM0SEUzdWM0ZVlqMHJXWXBFVjhXYWxUUGNubzFSdkRfcnBIYTR2M205MXA2YnR6dF9udFE3U29ZdHJhd01pcnZLUlk4QUQ4d0ItSEZ4c2xlUDh0OFRLMzFXU0tXcEZsWTR4MWFRY3J4MGtZc1pPT2tmYjBoNmtLRTNrVnhhMGVqclpLZ2xpclRhWHRidlY3RmRYeURWVmwxYnZTOXhNOEVpNUhKTnFnTDBFWE9wQTJwQUp6eElJeGtSekt6WHhxVFZWeGF5b1BkVmVqRUp0NDQ2SkEzRjQ5V3ZmYkNSakFFUW9JXzJHTjloRGtEdW9TUTg?oc=5",
+          "published": "12 Dec 11:09",
+          "channel": "Google News"
+        }
+      ]
+    },
+    {
+      "ticker": "SDR",
+      "name": "SiteMinder",
+      "list": "Portfolio",
+      "count": 0,
+      "items": []
+    },
+    {
+      "ticker": "OCL",
+      "name": "Objective Corporation",
+      "list": "Portfolio",
+      "count": 0,
+      "items": []
+    },
+    {
+      "ticker": "SIG",
+      "name": "Sigma Healthcare",
+      "list": "Portfolio",
+      "count": 1,
+      "items": [
+        {
+          "title": "Sigma Healthcare (ASX:SIG) CFO Richard Murray To Exit As Search Begins - Simply Wall St",
+          "source": "Simply Wall St",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNeEwwU1RpWFh0cmZxUGNULUt2bWlIN2Nxa2tJRWFvbzI2ZW1nM25Ra2stTHpwX0NtWmpGU3IxQjJ5R2hHS1IxQkhTZlVOek93UHVTcDdpVTRkeG4taWtoOWRRLTZUWnk0QzI4NW5GQzRYUk40T0lCaFhDcTNuVnc2RGJWX01ISnVPNUdjMG90YkpScEpNMlhWRmNoNGFKSHdZbE5RTEdXOG9rUjdiOTBmalFmRGtDdlFQX2pSc2VZd1RHUlNoNXF1RWRtWDdnQVAtY0pKZU9TRdIB3AFBVV95cUxORk5pRTI1djFHVTRWNlZ0Q1MtV09KWTVnN3doZDJhNUtWYjhkek1SRF9tWjE1dGRnUzUwR3B0VmgyR0UxOTlsYlpTVzR0Ri05QTdmaWRzZWRRdG9NS0hvaFBCTThnRTdpaTRrVHlUTHkzTzRlQ1Mwd0w2NGpzUXpDWHVWSXdXN0VQMlNreWZfbTRNNzNoMFBFaDhHeUlWREt6TmJGeEJSVTlWSnQ3NlB1bk9WZkZGWF9hMDY2b3RkaENHYk1iTHJqZ05xOVZIQUhZTWhLUXlPOTF5UDVT?oc=5",
+          "published": "12 Dec 13:08",
+          "channel": "Google News"
+        }
+      ]
+    },
+    {
+      "ticker": "RMD",
+      "name": "ResMed",
+      "list": "Portfolio",
+      "count": 0,
+      "items": []
+    },
+    {
+      "ticker": "MFF",
+      "name": "MFF Capital",
+      "list": "Portfolio",
+      "count": 0,
+      "items": []
+    },
+    {
+      "ticker": "SHL",
+      "name": "Sonic Healthcare",
+      "list": "Watchlist",
+      "count": 2,
+      "items": [
+        {
+          "title": "Sonic Healthcare (ASX:SHL) Shares May Be 22% Below Fair Value On Cash Flow - Simply Wall St",
+          "source": "Simply Wall St",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQX051Y2kzQzZIR2JxcjFfeTF3OGhQc1cwNFF2RUVDWHZZQS1OdEFIOFJ3VWxSS0pxNlhuNldnUDlzX0hpRGh1cVg0S3lsNHhHVXNKdGpjYm1GZGx1TXZTcDBrSkx0U1lUakt3ZDE3SjNEaTktQUw5dTA3TDlBNzhGYlQxQ1kyN284LTVRWld1U1p5d3FjRnBjbExnWm9kdlRzS194ckdVUkhMaXRMYmxORGtiUk1zTFNaMG1DbUVLYl90Z05xbm9EellINVVoNWpFRUlyQnFlRdIB3AFBVV95cUxNQS1NS0Z6OWxKbllKaURxYTNidXdJNm5Fdzh0cUVJT1hyVmRTNjZnR2RWQjRYYjRUaG5sUFZjZVNjNW91NHNPNnJWRjFRWjZqTjh5M3Bud2FWZmZCSG9wMmI1OFkyel9FR3hLV05IMW02WHRjeHFISGJRanpDZFdaZHhZSHA4R0NCMWJSdGVTMWtFN2RCYU1PdEh5WG42RGlFNWhIcmJnTnJfM1ItcERYa0Vqd1NZNWV0LW9tVEU2QVNGYU90dm5zWHlUMWhIbFBZRm9JMVkyemJQYmJ5?oc=5",
+          "published": "11 Dec 10:09",
+          "channel": "Google News"
+        },
+        {
+          "title": "CITIWARRANTS 37.8517 SHL MINI SHORT (ASX:SHLKOP) - www.intelligentinvestor.com.au",
+          "source": "www.intelligentinvestor.com.au",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOc0VxNGdKWDdLU0hRMnZDeEo1SzJ0ekJ0Qlc0UmlaTHF0T053SThFbHRXUW11TXhweGtpdkpmRDZscWtZQjZXcm9yZGpQMVNIZTRRRTZTQnhfaHRQbFhyVC1KS2ZURHRHSDF6bndNUldneHBUbHpWN29hdmJUb1drNUJ6TmljU09mMi1ldFVMX3VxTEx4bVE?oc=5",
+          "published": "11 Dec 13:42",
+          "channel": "Google News"
+        }
+      ]
+    },
+    {
+      "ticker": "APA",
+      "name": "APA Group",
+      "list": "Watchlist",
+      "count": 1,
+      "items": [
+        {
+          "title": "How Is APA Group (ASX:APA) Funding Growth While Lifting Distributions? - Kalkine",
+          "source": "Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPXzBzdEIzNG1yR2t3Q2tHYk9RZmFTMmJKYmhaSVVaaEVhMlM3amh0QUlIUDR6dHZoRFZ5TXptUDZjM3dNTGtidG5UckticXBXYnBDRF9sbVp1cWEzRzNwY2dQQ3R3OXkxb1pTeTdGdVJKc3NLdDBhZHBoUFZnWjhCOTRzbTJkY3VZWjJBS3NlQU5nd3dwS0xKdU4tMjhudWxPU3BXZUppYw?oc=5",
+          "published": "11 Dec 13:17",
+          "channel": "Google News"
+        }
+      ]
+    },
+    {
+      "ticker": "NHC",
+      "name": "New Hope Corporation",
+      "list": "Watchlist",
+      "count": 2,
+      "items": [
+        {
+          "title": "New Hope Corporation Limited (NHC.AX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "source": "Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRUEF4UjNoNGduTHZFZFJYSXMyMVFxTFBjU0ttN0FwT05rWDNTSlZRTkN0M2k3eklEY0w1WUJzbnIyZjRXSnFiSUpmWWxzWVRpWkl6Qw?oc=5",
+          "published": "11 Dec 18:43",
+          "channel": "Google News"
+        },
+        {
+          "title": "New Hope (ASX:NHC) Shares May Look Stretched Despite Strong Earnings Backing - Yahoo Finance",
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeFJyRjJNc2thM3RVNWZvV3lPcFdSVFB5aWM5R3hWX2FFYzdrX3NPd091WmRRb3lQcDlyMktETUJ0UW5oVDctMEZtSUlyNldmUlJtbjJ0ZlozZGEwRmZQYTlydmNVMnVHRUFIWGJranZoZ2MwdVN5VzctREEzTTNLYTdzZnczT3NXbWZuNW9pclZhQQ?oc=5",
+          "published": "11 Dec 18:17",
+          "channel": "Google News"
+        }
+      ]
+    },
+    {
+      "ticker": "JBH",
+      "name": "JB Hi-Fi",
+      "list": "Watchlist",
+      "count": 2,
+      "items": [
+        {
+          "title": "JB Hi-Fi Limited (JBH.AX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "source": "Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9OMWMtN2NJYmNuMXVpc3ZMMFZLa0d5MVdPUnV0enRwamhTMjk1N3RhQTZlUFYtM3hqX3RPVncwUlZYRjFuYmNIU3ZYN0dxUThGLXVJcw?oc=5",
+          "published": "11 Dec 14:22",
+          "channel": "Google News"
+        },
+        {
+          "title": "CITIWARRANTS 28.7643 JBH 21-JAN-32 INSTAL MINI (ASX:JBHJOD) - intelligentinvestor.com.au",
+          "source": "intelligentinvestor.com.au",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeDIwUVVrMldaWUt1ZmZJRzkwTFZRbzE1c0dzUFZXRWRhV3R1WUJ2T0FUYTIySEpxdnNGMUppSjZXeFlkOWlPVml4aW1KcHRJWkhrRmpCTWpSUGpibmN4dnhwb2E0ZGpkRXlkRnJsV2t0NmZwV25TV01ZREduZll6VEEtM003eFN6a21HZEtERjlfSTB4YjlyOEZ3OENPMER0RFFTbw?oc=5",
+          "published": "12 Dec 18:08",
+          "channel": "Google News"
+        }
+      ]
+    },
+    {
+      "ticker": "4DX",
+      "name": "4DMedical",
+      "list": "Watchlist",
+      "count": 0,
+      "items": []
+    },
+    {
+      "ticker": "EIQ",
+      "name": "Echo IQ",
+      "list": "Watchlist",
+      "count": 0,
+      "items": []
+    }
+  ]
+}
