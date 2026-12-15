@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-15",
+  "threshold": 5.0,
+  "total": 31,
+  "flagged": [
+    {
+      "ticker": "4DX.AX",
+      "name": "4DMedical",
+      "list": "Watchlist",
+      "data": {
+        "price": 2.08,
+        "low": 2.02,
+        "high": 7.55
+      },
+      "dist": 2.97,
+      "pos": 1.1
+    },
+    {
+      "ticker": "LBL.AX",
+      "name": "LaserBond",
+      "list": "Portfolio",
+      "data": {
+        "price": 0.455,
+        "low": 0.435,
+        "high": 0.655
+      },
+      "dist": 4.6,
+      "pos": 9.1
+    },
+    {
+      "ticker": "CAT.AX",
+      "name": "Catapult Group",
+      "list": "Portfolio",
+      "data": {
+        "price": 2.54,
+        "low": 2.42,
+        "high": 4.5
+      },
+      "dist": 4.96,
+      "pos": 5.8
+    },
+    {
+      "ticker": "WES.AX",
+      "name": "Wesfarmers",
+      "list": "Portfolio",
+      "data": {
+        "price": 74.84,
+        "low": 70.8,
+        "high": 93.25
+      },
+      "dist": 5.71,
+      "pos": 18.0
+    },
+    {
+      "ticker": "SIG.AX",
+      "name": "Sigma Healthcare",
+      "list": "Portfolio",
+      "data": {
+        "price": 2.68,
+        "low": 2.47,
+        "high": 3.2
+      },
+      "dist": 8.5,
+      "pos": 28.8
+    },
+    {
+      "ticker": "JBH.AX",
+      "name": "JB Hi-Fi",
+      "list": "Watchlist",
+      "data": {
+        "price": 71.3,
+        "low": 64.18,
+        "high": 97.01
+      },
+      "dist": 11.09,
+      "pos": 21.7
+    },
+    {
+      "ticker": "ARB.AX",
+      "name": "ARB Corporation",
+      "list": "Portfolio",
+      "data": {
+        "price": 18.31,
+        "low": 16.21,
+        "high": 33.14
+      },
+      "dist": 12.95,
+      "pos": 12.4
+    },
+    {
+      "ticker": "APE.AX",
+      "name": "Eagers Automotive",
+      "list": "Portfolio",
+      "data": {
+        "price": 15.4,
+        "low": 13.45,
+        "high": 29.26
+      },
+      "dist": 14.5,
+      "pos": 12.3
+    },
+    {
+      "ticker": "SGH.AX",
+      "name": "SGH Limited",
+      "list": "Portfolio",
+      "data": {
+        "price": 40.55,
+        "low": 35.36,
+        "high": 51.99
+      },
+      "dist": 14.68,
+      "pos": 31.2
+    }
+  ]
+}
