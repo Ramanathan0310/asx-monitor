@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-18",
+  "total": 31,
+  "hot": [
+    {
+      "ticker": "PME.AX",
+      "name": "Pro Medicus",
+      "list": "Portfolio",
+      "data": {
+        "price": 249.26,
+        "low": 107.75,
+        "high": 249.26
+      },
+      "dist_to_high": 0.0,
+      "pos": 100.0
+    },
+    {
+      "ticker": "ALL.AX",
+      "name": "Aristocrat Leisure",
+      "list": "Portfolio",
+      "data": {
+        "price": 68.91,
+        "low": 44.18,
+        "high": 69.0
+      },
+      "dist_to_high": 0.13,
+      "pos": 99.6
+    },
+    {
+      "ticker": "XRF.AX",
+      "name": "XRF Scientific",
+      "list": "Portfolio",
+      "data": {
+        "price": 2.26,
+        "low": 1.6,
+        "high": 2.3
+      },
+      "dist_to_high": 1.74,
+      "pos": 94.3
+    },
+    {
+      "ticker": "SOL.AX",
+      "name": "Washington H. Soul Pattinson",
+      "list": "Portfolio",
+      "data": {
+        "price": 47.85,
+        "low": 35.48,
+        "high": 49.43
+      },
+      "dist_to_high": 3.2,
+      "pos": 88.7
+    }
+  ],
+  "warm": [
+    {
+      "ticker": "CSL.AX",
+      "name": "CSL Limited",
+      "list": "Portfolio",
+      "data": {
+        "price": 196.94,
+        "low": 90.0,
+        "high": 210.65
+      },
+      "dist_to_high": 6.51,
+      "pos": 88.6
+    },
+    {
+      "ticker": "RMD.AX",
+      "name": "ResMed",
+      "list": "Portfolio",
+      "data": {
+        "price": 36.68,
+        "low": 25.5,
+        "high": 39.1
+      },
+      "dist_to_high": 6.19,
+      "pos": 82.2
+    }
+  ]
+}
