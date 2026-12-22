@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-22",
+  "threshold": 5.0,
+  "total": 31,
+  "flagged": [
+    {
+      "ticker": "WES.AX",
+      "name": "Wesfarmers",
+      "list": "Portfolio",
+      "data": {
+        "price": 74.01,
+        "low": 70.8,
+        "high": 93.25
+      },
+      "dist": 4.53,
+      "pos": 14.3
+    },
+    {
+      "ticker": "4DX.AX",
+      "name": "4DMedical",
+      "list": "Watchlist",
+      "data": {
+        "price": 2.17,
+        "low": 2.02,
+        "high": 7.55
+      },
+      "dist": 7.43,
+      "pos": 2.7
+    },
+    {
+      "ticker": "SIG.AX",
+      "name": "Sigma Healthcare",
+      "list": "Portfolio",
+      "data": {
+        "price": 2.7,
+        "low": 2.47,
+        "high": 3.2
+      },
+      "dist": 9.31,
+      "pos": 31.5
+    },
+    {
+      "ticker": "LBL.AX",
+      "name": "LaserBond",
+      "list": "Portfolio",
+      "data": {
+        "price": 0.48,
+        "low": 0.435,
+        "high": 0.65
+      },
+      "dist": 10.34,
+      "pos": 20.9
+    },
+    {
+      "ticker": "JBH.AX",
+      "name": "JB Hi-Fi",
+      "list": "Watchlist",
+      "data": {
+        "price": 72.37,
+        "low": 64.18,
+        "high": 97.01
+      },
+      "dist": 12.76,
+      "pos": 24.9
+    },
+    {
+      "ticker": "ARB.AX",
+      "name": "ARB Corporation",
+      "list": "Portfolio",
+      "data": {
+        "price": 18.36,
+        "low": 16.21,
+        "high": 33.14
+      },
+      "dist": 13.26,
+      "pos": 12.7
+    }
+  ]
+}
