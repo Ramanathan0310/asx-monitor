@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-25",
+  "threshold": 5.0,
+  "total": 31,
+  "flagged": [
+    {
+      "ticker": "4DX.AX",
+      "name": "4DMedical",
+      "list": "Watchlist",
+      "data": {
+        "price": 2.14,
+        "low": 2.02,
+        "high": 7.55
+      },
+      "dist": 5.94,
+      "pos": 2.2
+    },
+    {
+      "ticker": "WES.AX",
+      "name": "Wesfarmers",
+      "list": "Portfolio",
+      "data": {
+        "price": 75.38,
+        "low": 70.8,
+        "high": 93.25
+      },
+      "dist": 6.47,
+      "pos": 20.4
+    },
+    {
+      "ticker": "SIG.AX",
+      "name": "Sigma Healthcare",
+      "list": "Portfolio",
+      "data": {
+        "price": 2.74,
+        "low": 2.47,
+        "high": 3.2
+      },
+      "dist": 10.93,
+      "pos": 37.0
+    },
+    {
+      "ticker": "LBL.AX",
+      "name": "LaserBond",
+      "list": "Portfolio",
+      "data": {
+        "price": 0.49,
+        "low": 0.435,
+        "high": 0.65
+      },
+      "dist": 12.64,
+      "pos": 25.6
+    },
+    {
+      "ticker": "JBH.AX",
+      "name": "JB Hi-Fi",
+      "list": "Watchlist",
+      "data": {
+        "price": 73.2,
+        "low": 64.18,
+        "high": 96.96
+      },
+      "dist": 14.05,
+      "pos": 27.5
+    }
+  ]
+}
