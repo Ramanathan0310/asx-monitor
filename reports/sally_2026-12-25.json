@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-25",
+  "total": 31,
+  "hot": [
+    {
+      "ticker": "ALL.AX",
+      "name": "Aristocrat Leisure",
+      "list": "Portfolio",
+      "data": {
+        "price": 70.15,
+        "low": 44.18,
+        "high": 70.45
+      },
+      "dist_to_high": 0.43,
+      "pos": 98.9
+    },
+    {
+      "ticker": "SOL.AX",
+      "name": "Washington H. Soul Pattinson",
+      "list": "Portfolio",
+      "data": {
+        "price": 49.54,
+        "low": 36.3,
+        "high": 49.91
+      },
+      "dist_to_high": 0.74,
+      "pos": 97.3
+    },
+    {
+      "ticker": "XRF.AX",
+      "name": "XRF Scientific",
+      "list": "Portfolio",
+      "data": {
+        "price": 2.34,
+        "low": 1.6,
+        "high": 2.37
+      },
+      "dist_to_high": 1.27,
+      "pos": 96.1
+    },
+    {
+      "ticker": "MFF.AX",
+      "name": "MFF Capital",
+      "list": "Portfolio",
+      "data": {
+        "price": 5.35,
+        "low": 4.125,
+        "high": 5.5
+      },
+      "dist_to_high": 2.73,
+      "pos": 89.1
+    },
+    {
+      "ticker": "SHL.AX",
+      "name": "Sonic Healthcare",
+      "list": "Watchlist",
+      "data": {
+        "price": 23.31,
+        "low": 18.11,
+        "high": 24.27
+      },
+      "dist_to_high": 3.96,
+      "pos": 84.4
+    },
+    {
+      "ticker": "RMD.AX",
+      "name": "ResMed",
+      "list": "Portfolio",
+      "data": {
+        "price": 37.15,
+        "low": 25.5,
+        "high": 39.1
+      },
+      "dist_to_high": 4.99,
+      "pos": 85.7
+    }
+  ],
+  "warm": [
+    {
+      "ticker": "PME.AX",
+      "name": "Pro Medicus",
+      "list": "Portfolio",
+      "data": {
+        "price": 268.73,
+        "low": 107.75,
+        "high": 284.16
+      },
+      "dist_to_high": 5.43,
+      "pos": 91.3
+    },
+    {
+      "ticker": "CSL.AX",
+      "name": "CSL Limited",
+      "list": "Portfolio",
+      "data": {
+        "price": 199.85,
+        "low": 90.0,
+        "high": 210.65
+      },
+      "dist_to_high": 5.13,
+      "pos": 91.0
+    }
+  ]
+}
