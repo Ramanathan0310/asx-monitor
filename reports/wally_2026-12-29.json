@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-29",
+  "threshold": 5.0,
+  "total": 31,
+  "flagged": [
+    {
+      "ticker": "WES.AX",
+      "name": "Wesfarmers",
+      "list": "Portfolio",
+      "data": {
+        "price": 76.4,
+        "low": 70.8,
+        "high": 93.25
+      },
+      "dist": 7.91,
+      "pos": 24.9
+    },
+    {
+      "ticker": "LBL.AX",
+      "name": "LaserBond",
+      "list": "Portfolio",
+      "data": {
+        "price": 0.485,
+        "low": 0.435,
+        "high": 0.65
+      },
+      "dist": 11.49,
+      "pos": 23.3
+    },
+    {
+      "ticker": "SIG.AX",
+      "name": "Sigma Healthcare",
+      "list": "Portfolio",
+      "data": {
+        "price": 2.755,
+        "low": 2.47,
+        "high": 3.2
+      },
+      "dist": 11.54,
+      "pos": 39.0
+    },
+    {
+      "ticker": "4DX.AX",
+      "name": "4DMedical",
+      "list": "Watchlist",
+      "data": {
+        "price": 2.275,
+        "low": 2.02,
+        "high": 7.55
+      },
+      "dist": 12.62,
+      "pos": 4.6
+    }
+  ]
+}
