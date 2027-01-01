@@ -1,0 +1,128 @@
+{
+  "date": "2027-01-01",
+  "total": 31,
+  "hot": [
+    {
+      "ticker": "ALL.AX",
+      "name": "Aristocrat Leisure",
+      "list": "Portfolio",
+      "data": {
+        "price": 70.32,
+        "low": 44.18,
+        "high": 71.47
+      },
+      "dist_to_high": 1.61,
+      "pos": 95.8
+    },
+    {
+      "ticker": "SOL.AX",
+      "name": "Washington H. Soul Pattinson",
+      "list": "Portfolio",
+      "data": {
+        "price": 49.26,
+        "low": 36.75,
+        "high": 50.23
+      },
+      "dist_to_high": 1.93,
+      "pos": 92.8
+    },
+    {
+      "ticker": "MFF.AX",
+      "name": "MFF Capital",
+      "list": "Portfolio",
+      "data": {
+        "price": 5.36,
+        "low": 4.125,
+        "high": 5.5
+      },
+      "dist_to_high": 2.55,
+      "pos": 89.8
+    },
+    {
+      "ticker": "CSL.AX",
+      "name": "CSL Limited",
+      "list": "Portfolio",
+      "data": {
+        "price": 202.58,
+        "low": 90.0,
+        "high": 210.65
+      },
+      "dist_to_high": 3.83,
+      "pos": 93.3
+    },
+    {
+      "ticker": "XRF.AX",
+      "name": "XRF Scientific",
+      "list": "Portfolio",
+      "data": {
+        "price": 2.28,
+        "low": 1.6,
+        "high": 2.395
+      },
+      "dist_to_high": 4.8,
+      "pos": 85.5
+    },
+    {
+      "ticker": "PME.AX",
+      "name": "Pro Medicus",
+      "list": "Portfolio",
+      "data": {
+        "price": 270.5,
+        "low": 107.75,
+        "high": 284.16
+      },
+      "dist_to_high": 4.81,
+      "pos": 92.3
+    }
+  ],
+  "warm": [
+    {
+      "ticker": "TNE.AX",
+      "name": "TechnologyOne",
+      "list": "Portfolio",
+      "data": {
+        "price": 32.94,
+        "low": 20.14,
+        "high": 35.15
+      },
+      "dist_to_high": 6.29,
+      "pos": 85.3
+    },
+    {
+      "ticker": "RMD.AX",
+      "name": "ResMed",
+      "list": "Portfolio",
+      "data": {
+        "price": 36.68,
+        "low": 25.5,
+        "high": 39.1
+      },
+      "dist_to_high": 6.19,
+      "pos": 82.2
+    },
+    {
+      "ticker": "WTC.AX",
+      "name": "WiseTech Global",
+      "list": "Portfolio",
+      "data": {
+        "price": 61.94,
+        "low": 28.76,
+        "high": 69.24
+      },
+      "dist_to_high": 10.54,
+      "pos": 82.0
+    },
+    {
+      "ticker": "SHL.AX",
+      "name": "Sonic Healthcare",
+      "list": "Watchlist",
+      "data": {
+        "price": 23.05,
+        "low": 18.11,
+        "high": 24.27
+      },
+      "dist_to_high": 5.03,
+      "pos": 80.2
+    }
+  ]
+}
